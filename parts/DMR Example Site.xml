@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?><vehicle data_version="3" bodies_id="439"><authors/><bodies><body unique_id="439"><components><c><o r="1,0,0,0,1,0,0,0,1" sc="6"/></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp z="1"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp z="2"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp z="3"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp z="4"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp z="5"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp z="6"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp z="7"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-1" z="1"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-1" z="2"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-1" z="3"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-1" z="4"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-1" z="5"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-1" z="6"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-1" z="7"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-2" z="1"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-2" z="2"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-2" z="3"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-2" z="4"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-2" z="5"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-2" z="6"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-2" z="7"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-3" z="1"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-3" z="2"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-3" z="3"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-3" z="4"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-3" z="5"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-3" z="6"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-3" z="7"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-4" z="1"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-4" z="2"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-4" z="3"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-4" z="4"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-4" z="5"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-4" z="6"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-4" z="7"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-5" z="1"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-5" z="2"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-5" z="3"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-5" z="4"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-5" z="5"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-5" z="6"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-5" z="7"/></o></c><c d="rx_small_v2"><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="5"><vp x="-1" y="1" z="7"/><logic_slots><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/></logic_slots></o></c><c d="rx_small_v2"><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="5"><vp x="-2" y="1" z="7"/><logic_slots><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/></logic_slots></o></c><c d="rx_small_v2"><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="5"><vp x="-1" y="1" z="5"/><logic_slots><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/></logic_slots></o></c><c d="rx_small_v2"><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="5"><vp x="-2" y="1" z="5"/><logic_slots><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/></logic_slots></o></c><c d="rx_small_v2"><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="5"><vp x="-1" y="1" z="3"/><logic_slots><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/></logic_slots></o></c><c d="rx_small_v2"><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="5"><vp x="-2" y="1" z="3"/><logic_slots><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/></logic_slots></o></c><c d="button_toggle"><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="5" hold_duration="1"><vp x="-5" y="1" z="1"/><logic_slots><slot/><slot/><slot/><slot/><slot/></logic_slots><min_lever_value text="0"/><max_lever_value text="1" value="1"/><starting_lever_value text="0"/></o></c><c d="battery_medium"><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-2" y="1" z="1"/><logic_slots><slot/><slot/><slot/></logic_slots></o></c><c d="monitor_2"><o r="0,0,-1,0,1,0,1,0,0" bc="454545" ac="454545" sc="12"><vp x="-4" y="2" z="3"/><logic_slots><slot editor_connected="1"/><slot/><slot editor_connected="1"/></logic_slots></o></c><c d="rx_huge_v2"><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="5"><vp x="-4" y="1" z="1"/><logic_slots><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/></logic_slots></o></c><c d="microprocessor"><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="46"><microprocessor_definition name="DMR Site 1 Main" description="DMR CPS site 1" width="3" length="5" id_counter="62" id_counter_node="17"><nodes><n id="1" component_id="1"><node label="Control RX" mode="1" type="5" description="Composite out of the Control RX antenna."></node></n><n id="2" component_id="2"><node label="Voice 1 RX" mode="1" type="5" description="Composite out of the Voice 1 RX antenna."><position x="1"/></node></n><n id="3" component_id="3"><node label="Voice 2 RX" mode="1" type="5" description="Composite out of the Voice 2 RX antenna."><position x="2"/></node></n><n id="4" component_id="4"><node label="Site On" mode="1" description="Turns the site on."><position z="1"/></node></n><n id="5" component_id="5"><node label="Link RX" mode="1" type="5" description="Composite out of the Link RX antenna. Only needed when this site is linked to others."><position x="1" z="1"/></node></n><n id="6" component_id="41"><node label="TX Data" type="5" description="Composite into all three TX antennas."><position z="1"/></node></n><n id="7" component_id="43"><node label="Control Transmit" description="Transmit on the Control TX antenna."><position x="2" z="1"/></node></n><n id="8" component_id="45"><node label="Voice 1 Transmit" description="Transmit on the Voice 1 TX antenna."><position z="2"/></node></n><n id="9" component_id="47"><node label="Voice 2 Transmit" description="Transmit on the Voice 2 TX antenna."><position x="1" z="2"/></node></n><n id="10" component_id="49"><node label="Control TX Freq" type="1" description="Frequency of the Control TX antenna."><position x="2" z="2"/></node></n><n id="11" component_id="51"><node label="Control RX Freq" type="1" description="Frequency of the Control RX antenna."><position z="3"/></node></n><n id="12" component_id="53"><node label="Voice 1 TX Freq" type="1" description="Frequency of the Voice 1 TX antenna."><position x="1" z="3"/></node></n><n id="13" component_id="55"><node label="Voice 1 RX Freq" type="1" description="Frequency of the Voice 1 RX antenna."><position x="2" z="3"/></node></n><n id="14" component_id="57"><node label="Voice 2 TX Freq" type="1" description="Frequency of the Voice 2 TX antenna."><position z="4"/></node></n><n id="15" component_id="59"><node label="Voice 2 RX Freq" type="1" description="Frequency of the Voice 2 RX antenna."><position x="1" z="4"/></node></n><n id="16" component_id="60"><node label="Status Monitor" type="6" description="Optional 64x64 or larger monitor."><position x="2" z="4"/></node></n><n id="17" component_id="62"><node label="Link RX Freq" type="1" description="Frequency of the Link RX antenna."></node></n></nodes><group><data><inputs/><outputs/></data><components><c type="31"><object id="6" i="12"><pos x="-6.5" y="9.5"/><in1 component_id="1"/></object></c><c type="31"><object id="7" i="13"><pos x="-6.5" y="9"/><in1 component_id="1"/></object></c><c type="31"><object id="8" i="14"><pos x="-6.5" y="8.5"/><in1 component_id="1"/></object></c><c type="31"><object id="9" i="15"><pos x="-6.5" y="8"/><in1 component_id="1"/></object></c><c type="31"><object id="10" i="16"><pos x="-6.5" y="7.5"/><in1 component_id="1"/></object></c><c type="31"><object id="11" i="17"><pos x="-6.5" y="7"/><in1 component_id="1"/></object></c><c type="31"><object id="12" i="12"><pos x="-6.5" y="6.5"/><in1 component_id="2"/></object></c><c type="31"><object id="13" i="13"><pos x="-6.5" y="6"/><in1 component_id="2"/></object></c><c type="31"><object id="14" i="15"><pos x="-6.5" y="5.5"/><in1 component_id="2"/></object></c><c type="31"><object id="15" i="16"><pos x="-6.5" y="5"/><in1 component_id="2"/></object></c><c type="31"><object id="16" i="12"><pos x="-6.5" y="4.5"/><in1 component_id="3"/></object></c><c type="31"><object id="17" i="13"><pos x="-6.5" y="4"/><in1 component_id="3"/></object></c><c type="31"><object id="18" i="15"><pos x="-6.5" y="3.5"/><in1 component_id="3"/></object></c><c type="31"><object id="19" i="16"><pos x="-6.5" y="3"/><in1 component_id="3"/></object></c><c type="31"><object id="20" i="1"><pos x="-6.5" y="2.5"/><in1 component_id="5"/></object></c><c type="31"><object id="21" i="19"><pos x="-6.5" y="2"/><in1 component_id="5"/></object></c><c type="31"><object id="22" i="2"><pos x="-6.5" y="1.5"/><in1 component_id="5"/></object></c><c type="31"><object id="23" i="3"><pos x="-6.5" y="1"/><in1 component_id="5"/></object></c><c type="31"><object id="24" i="4"><pos x="-6.5" y="0.5"/><in1 component_id="5"/></object></c><c type="31"><object id="25" i="5"><pos x="-6.5"/><in1 component_id="5"/></object></c><c type="31"><object id="26" i="7"><pos x="-6.5" y="-0.5"/><in1 component_id="5"/></object></c><c type="31"><object id="27" i="8"><pos x="-6.5" y="-1"/><in1 component_id="5"/></object></c><c type="31"><object id="28" i="9"><pos x="-6.5" y="-1.5"/><in1 component_id="5"/></object></c><c type="31"><object id="29" i="10"><pos x="-6.5" y="-2"/><in1 component_id="5"/></object></c><c type="31"><object id="30" i="20"><pos x="-6.5" y="-2.5"/><in1 component_id="5"/></object></c><c type="31"><object id="31" i="14"><pos x="-6.5" y="-3"/><in1 component_id="5"/></object></c><c type="31"><object id="32" i="22"><pos x="-6.5" y="-3.5"/><in1 component_id="5"/></object></c><c type="31"><object id="33" i="26"><pos x="-6.5" y="-4"/><in1 component_id="5"/></object></c><c type="31"><object id="34" i="27"><pos x="-6.5" y="-4.5"/><in1 component_id="5"/></object></c><c type="31"><object id="35" i="28"><pos x="-6.5" y="-5"/><in1 component_id="5"/></object></c><c type="31"><object id="36" i="29"><pos x="-6.5" y="-5.5"/><in1 component_id="5"/></object></c><c type="31"><object id="37" i="31"><pos x="-6.5" y="-6"/><in1 component_id="5"/></object></c><c type="41"><object id="38" count="1"><pos x="-4" y="-2"/><in1 component_id="4"/></object></c><c type="40"><object id="39" count="32"><pos x="-2" y="4"/><inc component_id="38"/><in1 component_id="6"/><in2 component_id="7"/><in3 component_id="8"/><in4 component_id="9"/><in5 component_id="10"/><in6 component_id="11"/><in7 component_id="12"/><in8 component_id="13"/><in9 component_id="14"/><in10 component_id="15"/><in11 component_id="16"/><in12 component_id="17"/><in13 component_id="18"/><in14 component_id="19"/><in15 component_id="20"/><in16 component_id="21"/><in17 component_id="22"/><in18 component_id="23"/><in19 component_id="24"/><in20 component_id="25"/><in21 component_id="26"/><in22 component_id="27"/><in23 component_id="28"/><in24 component_id="29"/><in25 component_id="30"/><in26 component_id="31"/><in27 component_id="32"/><in28 component_id="33"/><in29 component_id="34"/><in30 component_id="35"/><in31 component_id="36"/><in32 component_id="37"/></object></c><c type="56"><object id="40" script='local gn,fl=input.getNumber,math.floor
+local SYS,SID,H,NV,ET=5550,1,3*60,2,10*3600
+local CT,CR=500,505
+local FT={510,520}
+local FR={515,525}
+local NM="Main"
+local LK={}
+local AL={}
+local OK for _,v in ipairs(AL)do OK=OK or{}OK[v]=true end
+local function ae(t)return{0,0,0,0,false,t or 0,SID,0,0}end
+local BZ,PQ={99,99},{0,0,0}
+local V={ae(),ae()}
+local L,S,R,Q,ah,RQ={-1,-1,-1},{},{},{},{},{}
+local u,aa,at,er,ea,on,ms,mt=0,{0,0,0},0,0,0,false,{0,0,0,0},0
+local li,lt,lf,ls,lc=1,0,0,0,-1
+for i=1,#LK do R[i]={u=-9999,er=0}end
+local function ac(id,g,p)
+local k,x
+if PQ[3]&gt;0 and PQ[1]~=id then return 2 end
+for i=1,2 do if V[i][3]&gt;0 and V[i][1]==g then
+if V[i][3]==1 and V[i][2]~=id then
+if not p or V[i][9]&gt;0 then return 2 end
+if V[i][7]~=SID then k=i else x=i end
+else k=i end
+end end
+for i=1,NV do if not k and V[i][3]==0 and BZ[i]&gt;20 then k=i end end
+for i=1,NV do if not k and(p or er==id)and V[i][3]==2 then k=i end end
+if not k then if p then PQ={id,g,120}end return 2 end
+if x then V[x]=ae()end
+if p then PQ[3]=0 end
+V[k]={g,id,1,0,false,0,SID,0,p and 1 or 0}
+return 1
+end
+local function af(q,o,g,s)
+local k=s*10000+q
+if q&gt;0 and not(ah[k]and u-ah[k]&lt;1800)then
+local z=o&gt;1900 and RQ or Q
+z[#z+1]={q,o,g,s}
+if o==1801 and er==-g then er=0 end
+end
+ah[k]=u
+end
+local function ag(j,g,s,f,p)
+local id,k=LK[j][1],nil
+for i=1,2 do if V[i][3]&gt;0 and V[i][1]==g then k=i end end
+if k then
+local v=V[k]
+if v[3]==1 and v[7]~=id and(v[9]&gt;p or v[9]==p and(v[7]~=SID or id&gt;SID))then return end
+else
+for i=1,NV do if not k and V[i][3]==0 then k=i end end
+end
+if k then V[k]={g,s,1,0,true,0,id,f,p}end
+end
+local function ad()
+lt=lt+1
+local c,id=gn(15),LK[li][1]
+if ls&gt;0 then ls=ls-1 lc=c
+elseif gn(16)==id and c~=lc then
+lc=c lf=lf+1
+local r=R[li]
+r.u=u
+local og,ab=gn(25),{}
+for i=0,1 do
+local g=gn(17+i*4)
+if g~=0 and gn(19+i*4)==1 and(i==0 and og%100 or fl(og/100))==id then ab[g]=true ag(li,g,gn(18+i*4),gn(20+i*4),fl(gn(32)/(i+1))%2)end
+end
+for i=1,2 do local v=V[i]if v[3]==1 and v[7]==id and not ab[v[1]]then v[3]=2 v[4]=0 end end
+local e=gn(27)==id and gn(26)or 0
+if e~=0 and e~=r.er and e==er then er=0 end
+r.er=e
+af(gn(28),gn(29),gn(30),gn(31))
+end
+if #LK&gt;1 and(lf&gt;1 or lt&gt;25)then li=li%#LK+1 lt=0 lf=0 ls=4 end
+end
+function onTick()
+u=u+1
+on=input.getBool(1)
+if not on then V={ae(),ae()}er=0 S={}aa={0,0,0}Q={}RQ={}mt=0 ms={0,0,0,0}end
+local id,op,g,c,q=gn(2),gn(3),gn(4),gn(5),gn(6)
+if on and gn(1)==SYS and c~=L[1]and id&gt;0 then
+local s=S[id]
+if not s or s[1]~=q or u-s[2]&gt;120 then
+local r=1
+if OK and not OK[id]then r=3
+elseif op==1 or op==2 then r=ac(id,g,op==2)
+elseif op==3 then er=id ea=ET
+elseif op==4 then if er==id then er=0 end
+elseif op==5 then af(q,1900+SID,0,id)
+elseif op&gt;999 then af(q,op,g,id)end
+aa={id,r,q}at=90
+S[id]={q,u}
+end
+end
+L[1]=c
+at=at-1 ea=ea-1 mt=mt-1 PQ[3]=PQ[3]-1
+if at&lt;0 then aa={0,0,0}end
+if ea&lt;=0 then er=0 end
+if on and #LK&gt;0 then ad()end
+for k=1,2 do
+local v,b=V[k],k*4+2
+c=gn(b+4)
+local n=gn(b+1)==SYS and c~=L[k+1]
+BZ[k]=n and v[7]==SID and 0 or BZ[k]+1
+n=n and gn(b+3)==v[1]
+L[k+1]=c
+id=gn(b+2)
+v[4]=v[4]+1 v[6]=v[6]-1
+if v[3]==1 and v[7]~=SID then
+for j=1,#LK do if LK[j][1]==v[7]and u-R[j].u&gt;60+30*#LK then v[3]=2 v[4]=0 end end
+elseif v[3]&gt;0 and n and(v[3]==2 and v[4]&gt;9 or id==v[2])then
+if id~=v[2]then v[9]=0 end
+v[2]=id v[3]=1 v[4]=0 v[5]=true v[7]=SID
+elseif v[3]==1 and v[4]&gt;(v[5]and 12 or 90)then
+if v[5]then v[3]=2 v[4]=0 else V[k]=ae(30)end
+elseif v[3]==2 and v[4]&gt;H then V[k]=ae(30)end
+end
+if mt&lt;=0 then ms=table.remove(Q,1)or table.remove(RQ,1)or{0,0,0,0}mt=ms[1]&gt;0 and 90 or 0 end
+local e,es=er,er~=0 and SID or 0
+for j=1,#LK do if e==0 and R[j].er~=0 and u-R[j].u&lt;600 then e=R[j].er es=LK[j][1]end end
+local o={SYS,u%9999+1}
+for k=1,2 do local v=V[k]for _,x in ipairs{v[1],v[2],v[3],FT[k],FR[k]}do o[#o+1]=x end end
+local function rx(k)local v=V[k]return v[3]==1 and v[7]~=SID and v[8]or FR[k]end
+for _,x in ipairs{aa[1],aa[2],e,0,aa[3],CT,CR,SID,V[1][7]+V[2][7]*100,FT[1],es,rx(1),rx(2),#LK&gt;0 and LK[li][2]or 0,ms[1],ms[2],ms[3],ms[4],FT[2]}do o[#o+1]=x end
+for i=1,#o do output.setNumber(i,o[i])end
+output.setNumber(32,V[1][9]+V[2][9]*2)
+output.setBool(1,on)
+for k=1,2 do output.setBool(k+1,on and(V[k][3]&gt;0 or V[k][6]&gt;0))end
+end
+function onDraw()
+local s=screen
+local function T(y,x)s.drawText(2,y,x)end
+s.setColor(3,5,8)s.drawClear()
+s.setColor(120,160,200)T(2,SID.." "..NM)
+if on then s.setColor(20,200,50)T(9,"CTL ON AIR")else s.setColor(90,90,90)T(9,"OFF")end
+for k=1,NV do
+local v=V[k]
+if v[3]==1 then s.setColor(220,40,30)elseif v[3]==2 then s.setColor(200,140,0)else s.setColor(70,80,90)end
+T(k*16+3,"V"..k..(v[3]==1 and(v[7]==SID and " TALK" or " LINK"..fl(v[7]))or v[3]==2 and " HANG" or " FREE"))
+if v[3]&gt;0 then T(k*16+10,(v[1]&lt;0 and "P" or "T")..fl(math.abs(v[1])).." "..fl(v[2]))end
+end
+for j=1,#LK do
+if on and u-R[j].u&lt;300 then s.setColor(20,200,50)else s.setColor(200,40,30)end
+T(46+j*7,"LK"..LK[j][1]..(on and u-R[j].u&lt;300 and " UP" or " DOWN"))
+end
+if er~=0 and u%30&lt;15 then s.setColor(255,20,20)T(51,"EMRG "..fl(er))end
+end'><pos y="4"/><in1 component_id="39"/></object></c><c type="29"><object id="42"><pos x="5" y="3.5"/><in1 component_id="40"/></object></c><c type="29"><object id="44" i="1"><pos x="5" y="3"/><in1 component_id="40"/></object></c><c type="29"><object id="46" i="2"><pos x="5" y="2.5"/><in1 component_id="40"/></object></c><c type="31"><object id="48" i="17"><pos x="5" y="2"/><in1 component_id="40"/></object></c><c type="31"><object id="50" i="18"><pos x="5" y="1.5"/><in1 component_id="40"/></object></c><c type="31"><object id="52" i="21"><pos x="5" y="1"/><in1 component_id="40"/></object></c><c type="31"><object id="54" i="23"><pos x="5" y="0.5"/><in1 component_id="40"/></object></c><c type="31"><object id="56" i="30"><pos x="5"/><in1 component_id="40"/></object></c><c type="31"><object id="58" i="24"><pos x="5" y="-0.5"/><in1 component_id="40"/></object></c><c type="31"><object id="61" i="25"><pos x="5" y="-1"/><in1 component_id="40"/></object></c></components><components_bridge><c type="4"><object id="1"><pos x="-8" y="6"/></object></c><c type="4"><object id="2"><pos x="-8" y="5.25"/></object></c><c type="4"><object id="3"><pos x="-8" y="4.5"/></object></c><c><object id="4"><pos x="-8" y="3.75"/></object></c><c type="4"><object id="5"><pos x="-8" y="3"/></object></c><c type="5"><object id="41"><pos x="12" y="6"/><in1 component_id="40"/></object></c><c type="1"><object id="43"><pos x="12" y="5.25"/><in1 component_id="42"/></object></c><c type="1"><object id="45"><pos x="12" y="4.5"/><in1 component_id="44"/></object></c><c type="1"><object id="47"><pos x="12" y="3.75"/><in1 component_id="46"/></object></c><c type="3"><object id="49"><pos x="12" y="3"/><in1 component_id="48"/></object></c><c type="3"><object id="51"><pos x="12" y="2.25"/><in1 component_id="50"/></object></c><c type="3"><object id="53"><pos x="12" y="1.5"/><in1 component_id="52"/></object></c><c type="3"><object id="55"><pos x="12" y="0.75"/><in1 component_id="54"/></object></c><c type="3"><object id="57"><pos x="12"/><in1 component_id="56"/></object></c><c type="3"><object id="59"><pos x="12" y="-0.75"/><in1 component_id="58"/></object></c><c type="7"><object id="60"><pos x="12" y="-1.5"/><in1 component_id="40" node_index="1"/></object></c><c type="3"><object id="62"><pos x="12" y="-2.25"/><in1 component_id="61"/></object></c></components_bridge><groups/></group></microprocessor_definition><vp x="-5" y="1" z="3"/><logic_slots><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/></logic_slots></o></c></components></body></bodies><logic_node_links><logic_node_link type="4"><voxel_pos_0 x="-2" y="2" z="2"/><voxel_pos_1 x="-1" y="1" z="3"/></logic_node_link><logic_node_link type="4"><voxel_pos_0 x="-2" y="2" z="2"/><voxel_pos_1 x="-2" y="1" z="3"/></logic_node_link><logic_node_link type="4"><voxel_pos_0 x="-2" y="2" z="2"/><voxel_pos_1 x="-2" y="1" z="5"/></logic_node_link><logic_node_link type="4"><voxel_pos_0 x="-2" y="2" z="2"/><voxel_pos_1 x="-1" y="1" z="5"/></logic_node_link><logic_node_link type="4"><voxel_pos_0 x="-2" y="2" z="2"/><voxel_pos_1 x="-1" y="1" z="7"/></logic_node_link><logic_node_link type="4"><voxel_pos_0 x="-2" y="2" z="2"/><voxel_pos_1 x="-2" y="1" z="7"/></logic_node_link><logic_node_link type="4"><voxel_pos_0 x="-2" y="2" z="2"/><voxel_pos_1 x="-5" y="1" z="1"/></logic_node_link><logic_node_link type="7"><voxel_pos_0 x="-2" y="2" z="5"/><voxel_pos_1 x="-1" y="1" z="5"/></logic_node_link><logic_node_link type="7"><voxel_pos_0 x="-2" y="2" z="7"/><voxel_pos_1 x="-1" y="1" z="7"/></logic_node_link><logic_node_link type="7"><voxel_pos_0 x="-2" y="2" z="3"/><voxel_pos_1 x="-1" y="1" z="3"/></logic_node_link><logic_node_link type="4"><voxel_pos_0 x="-2" y="2" z="2"/><voxel_pos_1 x="-4" y="2" z="3"/></logic_node_link><logic_node_link><voxel_pos_0 x="-5" y="1" z="1"/><voxel_pos_1 x="-4" y="2" z="3"/></logic_node_link><logic_node_link type="4"><voxel_pos_0 x="-4" y="1" z="1"/><voxel_pos_1 x="-2" y="2" z="2"/></logic_node_link><logic_node_link type="1"><voxel_pos_0 x="-4" y="1" z="7"/><voxel_pos_1 x="-2" y="2" z="7"/></logic_node_link><logic_node_link type="1"><voxel_pos_0 x="-3" y="1" z="6"/><voxel_pos_1 x="-2" y="2" z="5"/></logic_node_link><logic_node_link type="1"><voxel_pos_0 x="-5" y="1" z="6"/><voxel_pos_1 x="-2" y="2" z="3"/></logic_node_link><logic_node_link type="1"><voxel_pos_0 x="-3" y="1" z="5"/><voxel_pos_1 x="-1" y="2" z="3"/></logic_node_link><logic_node_link type="1"><voxel_pos_0 x="-4" y="1" z="6"/><voxel_pos_1 x="-1" y="2" z="5"/></logic_node_link><logic_node_link type="1"><voxel_pos_0 x="-5" y="1" z="7"/><voxel_pos_1 x="-1" y="2" z="7"/></logic_node_link><logic_node_link><voxel_pos_0 x="-3" y="1" z="4"/><voxel_pos_1 x="-1" y="1" z="3"/></logic_node_link><logic_node_link><voxel_pos_0 x="-4" y="1" z="5"/><voxel_pos_1 x="-1" y="1" z="7"/></logic_node_link><logic_node_link><voxel_pos_0 x="-5" y="1" z="5"/><voxel_pos_1 x="-1" y="1" z="5"/></logic_node_link><logic_node_link><voxel_pos_0 x="-5" y="1" z="1"/><voxel_pos_1 x="-5" y="1" z="4"/></logic_node_link><logic_node_link type="5"><voxel_pos_0 x="-2" y="2" z="7"/><voxel_pos_1 x="-3" y="1" z="3"/></logic_node_link><logic_node_link type="5"><voxel_pos_0 x="-2" y="2" z="5"/><voxel_pos_1 x="-4" y="1" z="3"/></logic_node_link><logic_node_link type="5"><voxel_pos_0 x="-2" y="2" z="3"/><voxel_pos_1 x="-5" y="1" z="3"/></logic_node_link><logic_node_link type="6"><voxel_pos_0 x="-3" y="1" z="7"/><voxel_pos_1 x="-4" y="2" z="3"/></logic_node_link><logic_node_link type="5"><voxel_pos_0 x="-5" y="1" z="4"/><voxel_pos_1 x="-1" y="1" z="3"/></logic_node_link><logic_node_link type="5"><voxel_pos_0 x="-5" y="1" z="4"/><voxel_pos_1 x="-1" y="1" z="5"/></logic_node_link><logic_node_link type="5"><voxel_pos_0 x="-5" y="1" z="4"/><voxel_pos_1 x="-1" y="1" z="7"/></logic_node_link><logic_node_link type="1"><voxel_pos_0 x="-5" y="1" z="3"/><voxel_pos_1 x="-4" y="2" z="1"/></logic_node_link><logic_node_link type="5"><voxel_pos_0 x="-4" y="2" z="1"/><voxel_pos_1 x="-4" y="1" z="4"/></logic_node_link></logic_node_links></vehicle>

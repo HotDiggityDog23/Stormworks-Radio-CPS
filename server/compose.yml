@@ -1,0 +1,18 @@
+services:
+  dmr-list:
+    image: node:22-alpine
+    container_name: dmr-list
+    command: node /app/server.js
+    user: "1000:1000"
+    restart: unless-stopped
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    mem_limit: 128m
+    environment:
+      DATA: /data
+      PORT: "8095"
+    ports: ["${PORT}:8095"]
+    volumes:
+      - ./server.js:/app/server.js:ro
+      - ./data:/data

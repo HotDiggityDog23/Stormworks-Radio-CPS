@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>DMR CPS</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='9' width='28' height='17' rx='3' fill='%2323282e'/%3E%3Crect x='11' y='12' width='11' height='8' fill='%23a9c4dd'/%3E%3Ccircle cx='7' cy='16' r='3' fill='%23555d66'/%3E%3Cpath d='M26 9V2' stroke='%2323282e' stroke-width='2'/%3E%3C/svg%3E">
+<style>
+:root{--line:#b9c0c7;--head:#e6e9ec;--sel:#1f5fa8;--ink:#1b1f23;--mut:#59636d;--err:#b3261e;--warn:#8a5a00}
+*{box-sizing:border-box}html,body{height:100%;margin:0}
+body{font:13px/1.35 "Segoe UI",Tahoma,sans-serif;color:var(--ink);background:#f3f4f6;display:grid;grid-template-rows:auto 1fr auto;overflow:hidden}
+button,input,select{font:inherit;color:inherit}
+button{background:linear-gradient(#fdfdfd,#e9ecef);border:1px solid #a4adb5;border-radius:2px;padding:4px 11px;cursor:pointer}
+button:hover:not(:disabled){background:#dcebfa;border-color:#5b93c9}button:disabled{opacity:.45;cursor:default}
+button:focus-visible,input:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid #2f7fd0;outline-offset:1px}
+#bar{display:flex;gap:2px;padding:5px 8px;background:linear-gradient(#fbfbfc,#e3e7ea);border-bottom:1px solid var(--line);align-items:stretch;flex-wrap:wrap}
+#bar button{display:flex;flex-direction:column;align-items:center;gap:2px;min-width:66px;background:none;border-color:transparent;padding:4px 8px}
+#bar button:hover:not(:disabled){background:#dcebfa;border-color:#8db8e0}
+#bar svg{width:24px;height:24px;stroke:#2b3a48;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+#bar i{width:1px;background:var(--line);margin:4px 6px}#sys{margin-left:auto;align-self:center;text-align:right;color:var(--mut);padding-right:6px}#sys b{display:block;color:var(--ink)}
+#main{display:grid;grid-template-columns:250px 1fr;min-height:0}
+#tree{background:#fff;border-right:1px solid var(--line);overflow:auto;padding:6px 0;user-select:none}
+.n{display:flex;align-items:center;gap:6px;padding:3px 8px;cursor:pointer;white-space:nowrap}
+.n:hover{background:#e9f2fb}.n.on{background:var(--sel);color:#fff}
+.n .t{overflow:hidden;text-overflow:ellipsis;flex:1}.n .x{width:14px;text-align:center;color:var(--mut);flex:none}.n.on .x{color:#fff}
+.d{width:8px;height:8px;border-radius:50%;flex:none}.d.new{background:#d08700}.d.ok{background:#2e8b45}.d.err{background:var(--err)}
+#pane{overflow:auto;padding:0 18px 24px;min-width:0}
+h1{font-size:17px;font-weight:600;margin:0 -18px 14px;padding:10px 18px;background:var(--head);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:8px;position:sticky;top:0;z-index:2}
+h1 span{flex:1}h1 button{font-size:13px;font-weight:400}
+fieldset{border:1px solid var(--line);background:#fff;margin:0 0 14px;padding:10px 14px 14px;max-width:780px}legend{font-weight:600;padding:0 6px}
+.f{display:grid;grid-template-columns:190px minmax(120px,240px) 1fr;gap:4px 12px;align-items:center;margin:6px 0}
+.f small{color:var(--mut)}.f input[type=checkbox]{justify-self:start;width:16px;height:16px}
+input:not([type=checkbox]),select{border:1px solid #9aa4ad;background:#fff;padding:3px 6px;border-radius:0;width:100%;min-width:0}
+.bad{border-color:var(--err)!important;background:#fff3f2!important}
+table{border-collapse:collapse;background:#fff;width:100%;max-width:780px;margin-bottom:8px}
+th{background:var(--head);text-align:left;font-weight:600;border:1px solid var(--line);padding:4px 7px}
+td{border:1px solid #d3d8dc;padding:0}td input:not([type=checkbox]),td select{border:0;padding:5px 7px;background:transparent}td.c{text-align:center;padding:3px}td.r{padding:5px 7px;color:var(--mut)}
+td input:focus,td select:focus{background:#eef6ff}td .b{border:0;background:none;padding:3px 8px;color:var(--mut)}td .b:hover:not(:disabled){color:var(--err);background:none}
+.row{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0 16px}p.h{max-width:780px;color:var(--mut);margin:0 0 12px}
+ul.m{list-style:none;margin:0 0 14px;padding:0;max-width:780px}ul.m li{padding:5px 10px;border-left:4px solid var(--warn);background:#fff8e6;margin-bottom:3px}ul.m li.error{border-color:var(--err);background:#fdeeed}
+ul.m button{border:0;background:none;padding:0;color:inherit;text-align:left;text-decoration:underline dotted}
+#stat{display:flex;gap:18px;padding:4px 10px;background:var(--head);border-top:1px solid var(--line);color:var(--mut);align-items:center}#stat #msg{flex:1;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.mem{display:flex;align-items:center;gap:7px}.mem u{display:block;width:110px;height:10px;border:1px solid #98a2ab;background:#fff}.mem u b{display:block;height:100%;background:#3f7fbf}.mem u b.hi{background:var(--err)}
+dialog{border:1px solid #6d7780;padding:0;min-width:430px;max-width:640px;box-shadow:0 8px 30px #0005;color:inherit}dialog::backdrop{background:#0004}
+dialog h2{font-size:14px;margin:0;padding:8px 14px;background:var(--head);border-bottom:1px solid var(--line)}dialog .c{padding:14px;max-height:60vh;overflow:auto}dialog .z{display:flex;justify-content:flex-end;gap:8px;padding:10px 14px;border-top:1px solid var(--line);background:#f3f4f6}
+dialog label.p{display:flex;gap:9px;padding:5px 6px;align-items:center}dialog label.p:hover{background:#eef5fc}dialog label.p em{margin-left:auto;color:var(--mut);font-style:normal}
+.pri{background:linear-gradient(#3b7fc4,#2565a5);color:#fff;border-color:#1d528a}.pri:hover:not(:disabled){background:#2f74ba}
+@media(max-width:760px){#main{grid-template-columns:180px 1fr}.f{grid-template-columns:1fr}}
+#main.home{grid-template-columns:1fr}#main.home #tree{display:none}#main.home table,#main.home p.h{max-width:940px}td button.lk{border:0;background:none;color:var(--sel);padding:5px 7px;text-align:left;width:100%;font-weight:600}td button.lk:hover{text-decoration:underline;background:none}td.r .d{display:inline-block;margin-right:7px}ul.m li button.fix{margin-left:8px;border:1px solid #a4adb5;background:#fff;text-decoration:none;padding:1px 8px}
+</style></head><body>
+<div id="bar" role="toolbar" aria-label="Main">
+<button id="bHome"><svg viewBox="0 0 24 24"><path d="M3 6h6l2 2h9v3M3 6v13h15l3-8H6l-3 8"/></svg>Open</button>
+<button id="bNewR"><svg viewBox="0 0 24 24"><path d="M3 11h14v9H3zM6 11V4M19 3v6M16 6h6M7 15h5"/></svg>New radio</button>
+<button id="bNewS"><svg viewBox="0 0 24 24"><path d="M9 21l4-14 4 14M10.500 16h5M13 7V4M4 3v6M1 6h6"/></svg>New site</button>
+<button id="bNewC"><svg viewBox="0 0 24 24"><path d="M3 4h18v12H3zM8 20h8M12 16v4M6 7h4v3H6zM12 7h4v3h-4zM6 12h10"/></svg>New console</button>
+<i></i>
+<button id="bRead"><svg viewBox="0 0 24 24"><path d="M3 10h11v9H3zM6 10V5M20 5v14M20 19l-3-3M20 19l3-3"/></svg>Read</button>
+<button id="bWrite"><svg viewBox="0 0 24 24"><path d="M3 10h11v9H3zM6 10V5M20 19V5M20 5l-3 3M20 5l3 3"/></svg>Write</button>
+<i></i>
+<button id="bClone"><svg viewBox="0 0 24 24"><path d="M3 7h11v12H3zM8 7V3h13v12h-7"/></svg>Clone</button>
+<button id="bDel"><svg viewBox="0 0 24 24"><path d="M5 7h14M9 7V4h6v3M7 7l1 13h8l1-13"/></svg>Delete</button>
+<i></i>
+<button id="bUndo"><svg viewBox="0 0 24 24"><path d="M8 5L4 9l4 4M4 9h10a6 6 0 0 1 0 12h-4"/></svg>Undo</button>
+<div id="sys"></div></div>
+<div id="main"><nav id="tree" role="tree" aria-label="Codeplug"></nav><section id="pane" aria-live="off"></section></div>
+<div id="stat"><span id="msg" role="status"></span><span id="mem" class="mem"></span><span id="chk"></span></div>
+<dialog id="dlg"></dialog>
+<script src="gen.js"></script><script src="app.js"></script></body></html>

@@ -1,0 +1,5 @@
+*.bin binary
+*.ogg binary
+*.png binary
+*.sh text eol=lf
+parts/*.xml -text

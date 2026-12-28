@@ -1,0 +1,730 @@
+<?xml version="1.0" encoding="UTF-8"?><vehicle data_version="3" bodies_id="450"><authors/><bodies><body unique_id="450"><components><c><o r="1,0,0,0,1,0,0,0,1" sc="6"/></c><c d="dmr_radio_screen_27dba2d184"><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="8"><vp y="1"/><logic_slots><slot editor_connected="1"/><slot/><slot editor_connected="1"/></logic_slots></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp z="1"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp z="2"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp z="3"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp z="4"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp z="5"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp z="6"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-1" z="1"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-1" z="2"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-1" z="3"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-1" z="4"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-1" z="5"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-1" z="6"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-2" z="1"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-2" z="2"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-2" z="3"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-2" z="4"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-2" z="5"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-2" z="6"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-1"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-2"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-2" z="-1"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp x="-1" z="-1"/></o></c><c><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="6"><vp z="-1"/></o></c><c d="dmr_radio_tones_4cf0cd12e9"><o r="0,0,1,0,1,0,-1,0,0" bc="2D2D2D" ac="2D2D2D" sc="5" decimal_point_pos="3"><vp x="1" y="1" z="-1"/><logic_slots><slot/><slot/><slot editor_connected="1"/></logic_slots><min_value text="-1.0" value="-1"/><max_value text="1.0" value="1"/></o></c><c d="dmr_radio_tones_4cf0cd12e9"><o r="0,0,1,0,1,0,-1,0,0" bc="2D2D2D" ac="2D2D2D" sc="5" decimal_point_pos="3" audio_data="warning2"><vp x="1" y="1" z="1"/><logic_slots><slot/><slot/><slot editor_connected="1"/></logic_slots><min_value text="-1.0" value="-1"/><max_value text="1.0" value="1"/></o></c><c d="dmr_radio_tones_4cf0cd12e9"><o r="0,0,1,0,1,0,-1,0,0" bc="2D2D2D" ac="2D2D2D" sc="5" decimal_point_pos="3" audio_data="warning3"><vp x="1" y="1" z="3"/><logic_slots><slot/><slot/><slot editor_connected="1"/></logic_slots><min_value text="-1.0" value="-1"/><max_value text="1.0" value="1"/></o></c><c d="dmr_radio_tones_4cf0cd12e9"><o r="0,0,1,0,1,0,-1,0,0" bc="2D2D2D" ac="2D2D2D" sc="5" decimal_point_pos="3" audio_data="beep1"><vp x="1" y="1" z="5"/><logic_slots><slot/><slot/><slot editor_connected="1"/></logic_slots><min_value text="-1.0" value="-1"/><max_value text="1.0" value="1"/></o></c><c d="dmr_radio_tones_4cf0cd12e9"><o r="0,0,1,0,1,0,-1,0,0" bc="2D2D2D" ac="2D2D2D" sc="5" decimal_point_pos="3" audio_data="beep2"><vp x="1" y="1" z="7"/><logic_slots><slot/><slot/><slot editor_connected="1"/></logic_slots><min_value text="-1.0" value="-1"/><max_value text="1.0" value="1"/></o></c><c d="dmr_radio_tones_4cf0cd12e9"><o r="0,0,1,0,1,0,-1,0,0" bc="2D2D2D" ac="2D2D2D" sc="5" decimal_point_pos="3" audio_data="seatbelt"><vp x="1" y="1" z="9"/><logic_slots><slot/><slot/><slot editor_connected="1"/></logic_slots><min_value text="-1.0" value="-1"/><max_value text="1.0" value="1"/></o></c><c d="dmr_radio_tones_4cf0cd12e9"><o r="0,0,1,0,1,0,-1,0,0" bc="2D2D2D" ac="2D2D2D" sc="5" decimal_point_pos="3" audio_data="airhorn"><vp x="1" y="1" z="11"/><logic_slots><slot/><slot/><slot editor_connected="1"/></logic_slots><min_value text="-1.0" value="-1"/><max_value text="1.0" value="1"/></o></c><c><o r="0,0,1,0,1,0,-1,0,0" sc="6"><vp x="1" z="-1"/></o></c><c><o r="0,0,1,0,1,0,-1,0,0" sc="6"><vp x="1"/></o></c><c><o r="0,0,1,0,1,0,-1,0,0" sc="6"><vp x="1" z="1"/></o></c><c><o r="0,0,1,0,1,0,-1,0,0" sc="6"><vp x="1" z="2"/></o></c><c><o r="0,0,1,0,1,0,-1,0,0" sc="6"><vp x="1" z="3"/></o></c><c><o r="0,0,1,0,1,0,-1,0,0" sc="6"><vp x="1" z="4"/></o></c><c><o r="0,0,1,0,1,0,-1,0,0" sc="6"><vp x="1" z="5"/></o></c><c><o r="0,0,1,0,1,0,-1,0,0" sc="6"><vp x="1" z="6"/></o></c><c><o r="0,0,1,0,1,0,-1,0,0" sc="6"><vp x="1" z="7"/></o></c><c><o r="0,0,1,0,1,0,-1,0,0" sc="6"><vp x="1" z="8"/></o></c><c><o r="0,0,1,0,1,0,-1,0,0" sc="6"><vp x="1" z="9"/></o></c><c><o r="0,0,1,0,1,0,-1,0,0" sc="6"><vp x="1" z="10"/></o></c><c><o r="0,0,1,0,1,0,-1,0,0" sc="6"><vp x="1" z="11"/></o></c><c d="rx_large_v2"><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="5"><vp x="1" y="1" z="4"/><logic_slots><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/></logic_slots></o></c><c d="battery_small"><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="2"><vp y="1" z="-1"/><logic_slots><slot/><slot/><slot/></logic_slots></o></c><c d="button_toggle"><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="5" hold_duration="1"><vp x="-2" y="1" z="-1"/><logic_slots><slot/><slot/><slot/><slot/><slot/></logic_slots><min_lever_value text="0"/><max_lever_value text="1" value="1"/><starting_lever_value text="0"/></o></c><c d="button_push"><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="5" hold_duration="1"><vp x="-2" y="1"/><logic_slots><slot/><slot/><slot/><slot/><slot/></logic_slots><min_lever_value text="0"/><max_lever_value text="1" value="1"/><starting_lever_value text="0"/></o></c><c d="speaker"><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="5" timer_scalar_1="0.183" timer_scalar_2="0.183"><vp x="1" y="1"/><logic_slots><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot editor_connected="1"/><slot/></logic_slots><property_output_float_val text="0"/><min_threshold text="0"/><max_threshold text="0"/><pid_controller_ki text="1" value="1"/><pid_controller_kp text="1" value="1"/><pid_controller_kd text="1" value="1"/><pid_controller_max_error text="0"/><exp text="2" value="2"/><min_lever_value text="-1" value="-1"/><max_lever_value text="1" value="1"/><starting_lever_value text="0"/></o></c><c d="mic"><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="5" timer_scalar_1="0.183" timer_scalar_2="0.183"><vp x="1" y="1" z="2"/><logic_slots><slot editor_connected="1"/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot editor_connected="1"/></logic_slots><property_output_float_val text="0"/><min_threshold text="0"/><max_threshold text="0"/><pid_controller_ki text="1" value="1"/><pid_controller_kp text="1" value="1"/><pid_controller_kd text="1" value="1"/><pid_controller_max_error text="0"/><exp text="2" value="2"/><min_lever_value text="-1" value="-1"/><max_lever_value text="1" value="1"/><starting_lever_value text="0"/></o></c><c d="microprocessor"><o r="1,0,0,0,1,0,0,0,1" bc="454545" ac="454545" sc="54"><microprocessor_definition name="XPR Engine 3 203" description="DMR CPS radio 203" width="3" length="6" id_counter="79" id_counter_node="21"><nodes><n id="1" component_id="1"><node label="Touch" mode="1" type="5" description="Composite from the monitor."></node></n><n id="2" component_id="2"><node label="Antenna Data In" mode="1" type="5" description="Composite out of the antenna."><position x="1"/></node></n><n id="3" component_id="3"><node label="Signal" mode="1" type="1" description="Signal strength from the antenna. Needed for roaming."><position x="2"/></node></n><n id="4" component_id="4"><node label="PTT" mode="1" description="Mic PTT button. Holding the mic jack on screen also works."><position z="1"/></node></n><n id="5" component_id="5"><node label="Ignition" mode="1" description="Ignition sense."><position x="1" z="1"/></node></n><n id="6" component_id="51"><node label="Monitor" type="6" description="Video to the 320x160 screen or the multiplayer DMR screen."><position x="2" z="1"/></node></n><n id="7" component_id="52"><node label="Antenna Data Out" type="5" description="Composite into the antenna."><position z="2"/></node></n><n id="8" component_id="54"><node label="Transmit" description="Antenna transmit."><position x="1" z="2"/></node></n><n id="9" component_id="56"><node label="Frequency" type="1" description="Antenna frequency."><position x="2" z="2"/></node></n><n id="10" component_id="58"><node label="Volume" type="1" description="Volume 0-1."><position z="3"/></node></n><n id="11" component_id="60"><node label="Talk Permit Tone" description="Buzzer: about half a second when the system grants the call."><position x="1" z="3"/></node></n><n id="12" component_id="62"><node label="Busy Tone" description="Buzzer: busy, denied, or no site."><position x="2" z="3"/></node></n><n id="13" component_id="64"><node label="Emergency Tone" description="Buzzer: on while another radio has an emergency up."><position z="4"/></node></n><n id="14" component_id="65"><node label="Data Out" type="5" description="Bool 1 power, 2 PTT, 3 emergency, 4 scan, 5 high power, 6 RX, 7 TX, 8 talkaround. Number 1 volume, 2 zone, 3 channel, 4 target (the frequency on talkaround), 5 contact ID."><position x="1" z="4"/></node></n><n id="15" component_id="67"><node label="Alert Tone" description="Buzzer: new message, or a call alert until it is answered."><position x="2" z="4"/></node></n><n id="16" component_id="69"><node label="Page Relay" description="On when this radio is paged. For the page tone, station lights or doors."></node></n><n id="17" component_id="71"><node label="Startup Tone" description="Buzzer: when the radio turns on."><position z="5"/></node></n><n id="18" component_id="73"><node label="Menu Tone 1" description="Buzzer: on a button press."><position x="1" z="5"/></node></n><n id="19" component_id="75"><node label="Menu Tone 2" description="Buzzer: on Back."><position x="2" z="5"/></node></n><n id="20" component_id="77"><node label="Scan On Tone" description="Buzzer: when scan turns on."><position x="2" z="1"/></node></n><n id="21" component_id="79"><node label="Scan Off Tone" description="Buzzer: when scan turns off."><position z="2"/></node></n></nodes><group><data><inputs/><outputs/></data><components><c type="31"><object id="9"><pos x="-6.5" y="10"/><in1 component_id="2"/></object></c><c type="31"><object id="10" i="1"><pos x="-6.5" y="9.5"/><in1 component_id="2"/></object></c><c type="31"><object id="11" i="2"><pos x="-6.5" y="9"/><in1 component_id="2"/></object></c><c type="31"><object id="12" i="3"><pos x="-6.5" y="8.5"/><in1 component_id="2"/></object></c><c type="31"><object id="13" i="4"><pos x="-6.5" y="8"/><in1 component_id="2"/></object></c><c type="31"><object id="14" i="5"><pos x="-6.5" y="7.5"/><in1 component_id="2"/></object></c><c type="31"><object id="15" i="6"><pos x="-6.5" y="7"/><in1 component_id="2"/></object></c><c type="31"><object id="16" i="7"><pos x="-6.5" y="6.5"/><in1 component_id="2"/></object></c><c type="31"><object id="17" i="8"><pos x="-6.5" y="6"/><in1 component_id="2"/></object></c><c type="31"><object id="18" i="9"><pos x="-6.5" y="5.5"/><in1 component_id="2"/></object></c><c type="31"><object id="19" i="10"><pos x="-6.5" y="5"/><in1 component_id="2"/></object></c><c type="31"><object id="20" i="11"><pos x="-6.5" y="4.5"/><in1 component_id="2"/></object></c><c type="31"><object id="21" i="12"><pos x="-6.5" y="4"/><in1 component_id="2"/></object></c><c type="31"><object id="22" i="13"><pos x="-6.5" y="3.5"/><in1 component_id="2"/></object></c><c type="31"><object id="23" i="14"><pos x="-6.5" y="3"/><in1 component_id="2"/></object></c><c type="31"><object id="24" i="16"><pos x="-6.5" y="2.5"/><in1 component_id="2"/></object></c><c type="31"><object id="25" i="17"><pos x="-6.5" y="2"/><in1 component_id="2"/></object></c><c type="31"><object id="26" i="22"><pos x="-6.5" y="1.5"/><in1 component_id="2"/></object></c><c type="31"><object id="27" i="26"><pos x="-6.5" y="1"/><in1 component_id="2"/></object></c><c type="31"><object id="28" i="27"><pos x="-6.5" y="0.5"/><in1 component_id="2"/></object></c><c type="31"><object id="29" i="28"><pos x="-6.5"/><in1 component_id="2"/></object></c><c type="31"><object id="30" i="29"><pos x="-6.5" y="-0.5"/><in1 component_id="2"/></object></c><c type="31"><object id="31" i="2"><pos x="-6.5" y="-1.5"/><in1 component_id="1"/></object></c><c type="31"><object id="32" i="3"><pos x="-6.5" y="-2"/><in1 component_id="1"/></object></c><c type="29"><object id="33"><pos x="-6.5" y="-2.5"/><in1 component_id="1"/></object></c><c type="29"><object id="34"><pos x="-6.5" y="-3"/><in1 component_id="7"/></object></c><c type="29"><object id="35" i="1"><pos x="-6.5" y="-3.5"/><in1 component_id="7"/></object></c><c type="29"><object id="36" i="2"><pos x="-6.5" y="-4"/><in1 component_id="7"/></object></c><c type="29"><object id="37" i="3"><pos x="-6.5" y="-4.5"/><in1 component_id="7"/></object></c><c type="29"><object id="38"><pos x="-6.5" y="-5"/><in1 component_id="8"/></object></c><c type="31"><object id="39" i="3"><pos x="-6.5" y="-5.5"/><in1 component_id="7"/></object></c><c type="31"><object id="40" i="5"><pos x="-6.5" y="-6"/><in1 component_id="7"/></object></c><c type="31"><object id="41" i="6"><pos x="-6.5" y="-6.5"/><in1 component_id="7"/></object></c><c type="31"><object id="42"><pos x="-6.5" y="-7"/><in1 component_id="8"/></object></c><c type="31"><object id="43" i="1"><pos x="-6.5" y="-7.5"/><in1 component_id="8"/></object></c><c type="31"><object id="44" i="2"><pos x="-6.5" y="-8"/><in1 component_id="8"/></object></c><c type="31"><object id="45" i="1"><pos x="-6.5" y="-8.5"/><in1 component_id="1"/></object></c><c type="29"><object id="46" i="7"><pos x="-6.5" y="-9"/><in1 component_id="7"/></object></c><c type="41"><object id="6" count="9"><pos x="-4" y="-2"/><in1 component_id="33"/><in2 component_id="4"/><in3 component_id="5"/><in4 component_id="34"/><in5 component_id="35"/><in6 component_id="36"/><in7 component_id="37"/><in8 component_id="38"/><in9 component_id="46"/></object></c><c type="40"><object id="47" count="32"><pos x="-2" y="4"/><inc component_id="6"/><in1 component_id="9"/><in2 component_id="10"/><in3 component_id="11"/><in4 component_id="12"/><in5 component_id="13"/><in6 component_id="14"/><in7 component_id="15"/><in8 component_id="16"/><in9 component_id="17"/><in10 component_id="18"/><in11 component_id="19"/><in12 component_id="20"/><in13 component_id="21"/><in14 component_id="22"/><in15 component_id="23"/><in16 component_id="24"/><in17 component_id="25"/><in18 component_id="26"/><in19 component_id="27"/><in20 component_id="28"/><in21 component_id="29"/><in22 component_id="30"/><in23 component_id="31"/><in24 component_id="32"/><in25 component_id="3"/><in26 component_id="39"/><in27 component_id="40"/><in28 component_id="41"/><in29 component_id="42"/><in30 component_id="43"/><in31 component_id="44"/><in32 component_id="45"/></object></c><c type="56"><object id="48" script='local gn,gb=input.getNumber,input.getBool
+local ME,SYS,TOT,RT,EM=203,5550,60,0.5,10
+local SL={{1,500,505}}
+local B={{3,11,22,22},{19,22,25,50},{44,22,25,50},{216,12,26,29},{216,45,26,29},{216,78,26,29},
+{74,122,31,24},{108,122,31,24},{142,122,31,24},{176,122,31,24},{214,122,30,24},{11,93,50,50}}
+local V={{0,0,0,0,0},{0,0,0,0,0}}
+local si,CD,CU=1,SL[1][2],SL[1][3]
+local st,F,tm,at,ab,nr,lc=0,CD,0,0,99,99,-1
+local op,av,as,ax,kf,ak,af=0,0,math.random(1,9999),0,1,0,0
+local lp,am,ah,ae,ct,aw,ad=false,false,false,0,0,0,0
+local aa={0,0,0}
+local er,es,b,h,dn=0,0,0,0,false
+local mq,mo,mg,mr,mi=0,0,0,1,{0,0,0,0}
+local aj,hp,le=0,false,false
+local an,lm=false,false
+local sr,rt,u={},0,0
+local so,kp,kd,lw,ls={0,0,0,0,0},0,0,0,false
+local gs,rg,rc=0,-1,0
+local dt,ds,et,bt=false,0,0,0
+local sk,ac,bs,cs,rs,hd=0,nil,0,0,0,0
+local function ay(f)if f~=F then F=f at=4 ab=99 end end
+local function ar()as=as%9999+1 st=2 tm=0 F=CU end
+local function ag(c)ae=c ct=120 ad=25 am=true end
+local function ai(k,g)kf=k ak=g st=5 tm=0 aw=35 ae=0 F=V[k][5]end
+local function aq(g)
+for k=1,2 do local v=V[k]if v[1]==g and v[2]~=ME and v[3]==1 then return true end end
+end
+local function ap()
+sk=sk+1 tm=0 hd=0
+if sk&lt;=#SL then ay(SL[sk][2])return end
+st=0 rs=600
+if ac and ac~=si and bs&gt;cs+(an and 0 or .02)then
+si=ac CD=SL[si][2]CU=SL[si][3]ah=false nr=0
+elseif cs&gt;0 then nr=0
+end
+ay(CD)
+if an then
+rt=300
+if ac then so[4]=20 ae=6 ct=120 else ad=25 ae=4 ct=120 end
+an=false
+end
+end
+function onTick()
+local on,em,au,mm=gb(4),gb(6),gn(25),gn(29)
+if em and not le then hp=EM&gt;0 end
+if not on or not em then aj=0 end
+local p,D=gb(5)or aj&gt;0,on and gb(9)
+local rq=math.floor(mm/10000)
+if rq&gt;0 and rq~=mq then mq=rq mo=mm%10000 mg=gn(30)mr=0 end
+local d,x,y=gb(1),gn(23),gn(24)
+if gn(32)&gt;200 then x=x-16 y=y/2 end
+if d then
+if not dn then
+b=0 h=0
+for i,r in ipairs(B)do if x&gt;=r[1]and y&gt;=r[2]and x&lt;r[1]+r[3]and y&lt;r[2]+r[4]then b=i end end
+end
+h=h+1
+else b=0 h=0 end
+dn=d
+for i=1,5 do so[i]=so[i]-1 end
+kd=kd-1
+if rg&gt;0 then rg=rg-1 end
+local w,sc=math.floor(gn(28)/100)%10,gb(7)
+if w==1 and lw==0 then so[1]=225 end
+if w==0 then so={0,0,0,0,0}kp=0 end
+lw=w
+if w==2 and d and h==1 and b&gt;3 and b&lt;12 then kp=b==11 and 3 or 2 kd=8 end
+if sc~=ls and w==2 then so[sc and 4 or 5]=20 kp=0 end
+ls=sc
+if em~=le then kp=0 end
+le=em
+if kp&gt;0 and kd&lt;=0 then so[kp]=8 kp=0 end
+local c=gn(st==8 and 16 or 2)
+if at&gt;0 then at=at-1 lc=c
+elseif st==8 then
+if gn(13)==SYS and gn(14)~=ME and gn(15)&gt;6 and gn(15)&lt;9 and c~=lc and not dt then
+lc=c ab=0 ds=gn(14)
+if gn(15)==7 then er=ds es=0 et=600 end
+else ab=ab+1 end
+elseif gn(1)==SYS and gn(17)==SL[st==7 and sk or si][2]and c~=lc then
+lc=c ab=0 hd=hd+1
+if st~=7 then
+for k=1,2 do for i=1,5 do V[k][i]=gn(k*5-3+i)end end
+aa={gn(13),gn(14),gn(16)}er=gn(15)es=gn(18)
+if gn(19)&gt;0 then mi={gn(19),gn(20),gn(21),gn(22)}end
+end
+else ab=ab+1 end
+local al=ab&lt;8
+if al and st&lt;7 then
+if SL[si][1]~=gs then gs=SL[si][1]rg=math.random(20,200)end
+if mi[2]==1900 and mi[1]~=rc then rc=mi[1]rg=math.random(20,900)end
+end
+if not on then gs=0 rg=-1 end
+if st==8 then nr=99 elseif al and st~=7 or st==2 or st==5 then nr=0 elseif st~=7 then nr=nr+1 end
+local np=p and not lp
+lp=p
+if not p then am=false end
+if aj&gt;0 and am and tm&gt;60 then am=false end
+if st==5 or dt then aj=aj-1 end
+aw=aw-1 ad=ad-1 ct=ct-1 rs=rs-1
+if ct&lt;=0 and ae~=1 then ae=0 end
+tm=tm+1
+if nr&gt;60 and mr==0 and st~=7 then mr=2 end
+local fs=gn(28)&gt;999
+if fs and not lm and on and st~=2 and st~=5 and st~=7 then
+an=true sr={}st=7 sk=0 ac=nil bs=0 cs=0 ap()
+elseif fs and not lm and st==7 and not an then an=true sr={}sk=0 ac=nil bs=0 cs=0 ap()end
+lm=fs
+u=u+1 rt=rt-1
+if not on then rt=0 end
+local rr=an and 1 or rt&gt;0 and 2 or 0
+if rr&gt;0 and #sr&gt;0 then local q=sr[u%#sr+1]rr=rr*100000+q[1]*1000+q[2]else rr=rr*100000 end
+if D and st~=8 then
+st=8 dt=false an=false ae=0 er=0 bt=0 rt=0 mi={0,0,0,0}ak=0
+for k=1,2 do V[k]={0,0,0,0,0}end
+elseif st==8 and not D then
+st=0 dt=false er=0 ae=0 nr=30 aj=0 aw=0
+if em then ah=false hp=false end
+end
+if not on then
+dt=false an=false
+if mr==0 then mr=2 end
+st=0 ay(CD)ae=0 aw=0 ad=0 nr=99 rs=0
+elseif st==8 then
+ay(gn(26))
+if mr==0 then mr=2 end
+et=et-1 bt=bt-1
+if et&lt;0 then er=0 end
+if em and aj&lt;=0 and(hp or bt&lt;0 and not al)then aj=hp and EM*60 or 20 hp=false bt=300 end
+if not em then bt=0 end
+if dt then
+ab=99
+if not p then dt=false at=4 elseif tm&gt;TOT*60 then dt=false at=4 ag(2)end
+elseif p and not am and(np or aj&gt;0)then
+if al and aj&lt;=0 then ag(2)else dt=true tm=0 ae=0 if aj&lt;=0 then aw=35 end end
+end
+elseif st==7 then
+if nr&gt;60 or an then ae=4 ct=2 if np and nr&gt;60 then ag(4)end end
+if al and hd&gt;3 then
+local q=au&gt;0 and au or .5
+if sk==si then cs=q end
+if q&gt;bs then bs=q ac=sk end
+if an then sr[#sr+1]={SL[sk][1],au&gt;0 and math.min(100,math.floor(au*100+.5))or 101}end
+ap()
+elseif tm&gt;25 then ap()end
+elseif st==0 then
+ay(CD)ak=0
+if ae==1 then ae=0 end
+if nr&gt;60 then
+for k=1,2 do V[k][1]=0 V[k][3]=0 end
+er=0
+if np then ag(4)end
+ae=4 ct=2
+end
+if #SL&gt;1 and not p and(nr&gt;60 and tm&gt;20 or rs&lt;=0 and al and au&gt;0 and au&lt;RT)then
+st=7 sk=0 ac=nil bs=0 cs=0 ap()
+elseif al then
+local w=gn(27)
+if em~=ah then op=em and 3 or 4 av=gn(26)ax=0 ar()
+elseif mr==0 then op=mo av=mg ax=0 ar()
+elseif rg==0 and not p then op=5 av=0 ax=0 ar()
+else
+for k=1,2 do
+if w~=0 and V[k][1]==w and V[k][3]&gt;0 then kf=k ak=w st=4 ay(V[k][4])break end
+end
+if st==0 and p and not am then op=1 av=gn(26)ax=0 ae=1 ar()end
+end
+end
+elseif(st==3 or st==6)and op==1 and al and aq(av)then
+ag(2)st=0
+elseif st==2 then
+if tm&gt;10 then st=3 tm=0 ay(CD)end
+elseif st==3 then
+local ao=al and aa[1]==ME and aa[3]==as
+if op==1 then
+if not p then st=0
+elseif ao and aa[2]==3 then ag(5)st=0
+elseif ao and aa[2]==2 then
+if ae~=2 then ad=25 end
+ae=2 ct=200 st=6 tm=0
+elseif al then
+for k=1,2 do if V[k][1]==av and V[k][2]==ME and V[k][3]==1 then ai(k,av)break end end
+end
+elseif ao then
+st=0
+if op&gt;999 then mr=aa[2]==1 and 1 or 2
+elseif op==5 then rg=-1
+else ah=op==3 if ah and hp then hp=false aj=EM*60 end end
+end
+if st==3 and tm&gt;30+ME%5*6 then
+ax=ax+1
+if ax&gt;5 then st=0 if op==1 then ag(3)elseif op&gt;999 then mr=2 elseif op==5 then rg=900 end else ar()end
+end
+elseif st==6 then
+if op==1 and not p then st=0 elseif tm&gt;45+ME%7*5 then ax=0 ar()end
+elseif st==4 then
+local v=V[kf]
+if nr&gt;60 or em~=ah or mr==0 and v[3]==2 or(al and(v[1]~=ak or v[3]==0 or gn(27)~=ak and tm&gt;10))then st=0
+elseif np then
+if al and(v[3]==2 or v[2]==ME)then ai(kf,ak)else ag(2)end
+end
+elseif st==5 then
+if not p then st=4 tm=0 ay(V[kf][4])
+elseif tm&gt;TOT*60 then ag(2)st=4 tm=0 ay(V[kf][4])end
+end
+local tx=st==2 or st==5 or dt
+local v=V[kf]
+local rx=on and al and(st==8 or st==4 and v[3]==1 and v[2]~=ME)
+af=af%9999+1
+local o={st==8 and ds or v[2],ak,b,h,V[1][3]&gt;0 and V[1][1]or 0,V[2][3]&gt;0 and V[2][1]or 0,ae,ME,
+al and math.max(1,math.min(4,math.ceil(au*4)))or 0,er,es,F,
+tx and SYS or 0,ME,dt and(em and 7 or 8)or st==5 and 9 or op,dt and 0 or st==5 and ak or av,af,as,nr&lt;=60 and SL[si][1]or 0,au,gn(28)%100,math.floor(gn(28)/100)%10,mq*10+mr,mi[1],mi[2],mi[3],mi[4],gn(31),rr}
+for i=1,29 do output.setNumber(i,o[i])end
+o={d,gb(2),rx,gb(3),st==5 or dt,on and nr&lt;=60,aw&gt;0,ad&gt;0,on and er~=0 and er~=ME,tx,em,gb(7)and not D,gb(8),so[1]&gt;0,so[2]&gt;0,so[3]&gt;0,so[4]&gt;0,so[5]&gt;0}
+for i=1,18 do output.setBool(i,o[i])end
+end'><pos y="4"/><in1 component_id="47"/></object></c><c type="56"><object id="49" script='local s,m=screen,1
+local gn,gb=input.getNumber,input.getBool
+local b,pw,aa,tx,rx,sc,em,t=0,0,0,false,false,false,false,0
+local B={[4]={216,12,26,29},[5]={216,45,26,29},[6]={216,78,26,29},[7]={74,122,31,24},[8]={108,122,31,24},[9]={142,122,31,24},[10]={176,122,31,24},[11]={214,122,30,24}}
+function onTick()
+t=t+1 b=gn(3)aa=gn(21)pw=gn(22)rx=gb(3)tx=gb(5)em=gb(11)sc=gb(12)
+end
+local function C(r,g,u)s.setColor(r,g,u)end
+local vx,vy=0,1
+local function R(x,y,w,h)s.drawRectF(x+vx,y*vy,w,h*vy)end
+local function Y(a,b,c,d,e,f)s.drawTriangleF(a+vx,b*vy,c+vx,d*vy,e+vx,f*vy)end
+local function Q(x,y,r)
+if vy&lt;2 then s.drawCircleF(x,y,r)return end
+local n=r&lt;3 and 8 or 24
+for i=1,n do
+local a,b=(i-1)*6.2832/n,i*6.2832/n
+Y(x,y,x+math.cos(a)*r,y+math.sin(a)*r,x+math.cos(b)*r,y+math.sin(b)*r)
+end
+end
+local function O(i)
+local r=B[i]
+if b==i then C(55,60,68)else C(27,30,34)end
+R(r[1]+1,r[2],r[3]-2,r[4])R(r[1],r[2]+1,r[3],r[4]-2)
+if pw&gt;0 then C(200,205,210)else C(70,74,80)end
+end
+function onDraw()
+C(0,0,0)s.drawClear()
+if s.getHeight()&gt;200 then vx=16 vy=2 else vx=0 vy=1 end
+C(13,14,16)R(3,0,314,160)R(0,3,320,154)
+if vy&gt;1 then R(-16,0,352,160)end
+C(24,26,29)R(3,2,314,2)
+C(19,20,23)R(70,8,142,110)
+C(20,22,25)Q(14,22,10)
+local function P()if b==1 then C(255,255,255)elseif pw&gt;0 then C(30,210,60)else C(70,74,80)end end
+P()
+if vy&lt;2 then s.drawCircle(14,22,5)else Q(14,22,6)C(20,22,25)Q(14,22,5)P()end
+R(14,15,1,7)
+C(2,2,3)Q(44,47,26)C(26,28,32)Q(44,47,24)C(15,16,19)Q(44,47,18)
+local a=math.rad(135+aa*13.5)
+if pw&gt;0 then C(220,225,230)else C(80,84,90)end
+Q(44+math.cos(a)*21,47+math.sin(a)*21,2)
+C(b==2 and 255 or 90,90,100)R(32,47,7,1)
+C(b==3 and 255 or 90,90,100)R(50,47,7,1)R(53,44,1,7)
+local f=t%30&lt;15
+if tx or(rx or pw==1)and f then C(20,255,40)else C(8,30,10)end R(4,60,3,11)
+if sc and f and not rx and not tx then C(255,170,0)else C(32,24,6)end R(9,60,3,11)
+if em and f then C(255,10,10)else C(34,8,8)end R(14,60,3,11)
+C(2,2,3)Q(36,118,25)
+if b==12 then C(20,110,35)else C(20,22,25)end
+Q(36,118,21)C(5,5,6)Q(36,118,15)C(120,105,50)
+for i=0,7 do R(math.floor(35.5+math.cos(i*.785)*9),math.floor(117.5+math.sin(i*.785)*9),2,2)end
+R(35,117,2,2)
+C(1,1,2)R(72,10,138,106)
+O(4)Y(229,20,222,32,236,32)
+O(6)Y(222,87,236,87,229,99)
+O(5)for i=0,2 do R(219,56+i*3,6,1)end
+for i=7,10 do O(i)end
+O(11)Y(217,134,222,130,222,138)R(222,133,5,2)Y(230,134,241,134,235.5,128)R(232,134,7,5)
+for i=0,3 do
+local v=42+i*27
+C(1,1,2)R(253,v,58,15)Q(253,v+7,7)Q(309,v+7,7)
+C(20,22,25)for j=0,2 do R(253,v+3+j*4,58,1)end
+end
+end'><pos x="2" y="5.5"/><in1 component_id="48"/></object></c><c type="56"><object id="7" script='A="Engine 3"
+ZS="Fire|Dispatch=101|Fire Tac 1=102|Fire Tac 2=103|Fireground=104;EMS|EMS Main=111|EMS Tac=112|Hospital=113;Law|PD Main=121|PD Tac=122|Car to Car=123"
+PS="Dispatch=1|Engine 3=203|Medic 1=301|Chief=100"
+NS="Main=1"
+KL={"Zone","Scan","Pwr","Emrg"}
+O={1,1,10,4,0,0,1,1,2,3,4,9,9,9,9}
+Z={}P={}
+for q in ZS:gmatch("[^;]+")do
+local r={q:match("^[^|]+")}
+for n,k,g in q:gmatch("|([^=~*|]+)([=~*])([%d.]+)")do g=tonumber(g)r[#r+1]={n,k=="*" and 0 or g,k=="=",k=="*" and g or nil}end
+Z[#Z+1]=r
+end
+function PL(s,t)for n,g in s:gmatch("([^=|]+)=(%d+)")do t[#t+1]={n,tonumber(g)}end return t end
+PL(PS,P)SN=PL(NS,{})
+I=input
+fl=math.floor
+K,F=" !%()+-./:&lt;&gt;0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghiklmnopqrstuvwxyzj",[=[????????D{??Wk__eb?GIGw??BaIA?A@BwOGA@?_OG??EB???_____??BXk??GIGgGAAaIA?Ngkea}?GF}C?PhLFBAKX[UA`CNxGgWMWkUIfKHKeS{?ogfa@LhKeQuFdKeQE^aHCb}LhKeR~GgKEA}FCSEB~OXKeR~?PGcR~]hKeA}^p?_P~?GN}A??V{E?_OSPOP~OGCA@~^oOoD~^q?_H~NgKEA}@`GcR~VcLEA}PdHcR~KXKeRE?ON{A@NwCA?~FsC@?^NwBa?~Wq__hb@pF?OFOwkeb`]IdQg_MGcQP~GGcQGw^xCQGwEIdQgw?_Gf{GNiTIcK]?_OP~?GFuG??Ga_`~?GF}A?]?`_H{]?_OP{MGcQGwAA`Oh{^B@OgGA?_OP{GIdQhGGGCP}C^CCA?{FCC@?[NGBA?{PD@@PCNIDA_KPHdRHC?FkQ?_]=]
+G={}
+for n=1,#K do
+local g={}
+local v=0
+for i=n*6-5,n*6 do v=v*64+F:byte(i)-63 end
+for c=0,4 do
+local a
+for b=0,7 do
+if b&lt;7 and v&gt;&gt;c*7+b&amp;1==1 then a=a or b elseif a then g[#g+1]={c,a,b-a}a=nil end
+end
+end
+G[K:sub(n,n)]=g
+end
+S={}z,c,ak,bl=O[1],O[2],O[3],O[4]ni=O[5]==1 pw=O[6]
+hi,sc,em,il=true,false,false,false
+ap,at,cl,it,fs,pk=0,0,0,0,0,0
+t,pt,b,h,vt,mt,id=0,0,0,0,0,0,0
+ms,tx,rx="",false,false
+dr=nil
+am,ld,cd,me,sg,er,es,sn,sl=0,0,0,0,0,0,0,0,0
+function nm(g,k)for _,q in ipairs(Z[z])do if q[2]==g and(q[3]or not k)then return q[1]end end return g&lt;0 and "Private" end
+function fd(t,i,d)for _,q in ipairs(t)do if q[2]==i then return q[1]end end return d..i end
+function cn(i)return fd(P,i,"ID ")end
+function sx(i)return fd(SN,i,"Site ")end
+function gi(i)return fl(I.getNumber(i))end
+function ah(s)ms=s mt=75 end
+function go(n,l,i)S[#S+1]={n,l,i or 1}end
+function oo(v)return v and "On" or "Off" end
+function no()S={}if dr then ah("Trunked Only")end return dr end
+function ac(q)if no()then return end id=q[2]go("Call",q[1])end
+function ai()if dr then no()else sc=not sc ah("Scan "..oo(sc))end end
+function ag()hi=not hi ah(hi and "High Power" or "Low Power")end
+function an()
+local l={}
+for i,q in ipairs(Z)do l[i]={q[1],function()z=i c=1 id=0 S={}end}end
+go("Zone",l,z)
+end
+function ab(n)S={}vt=0 mt=0 ap=n at=20 end
+function ae()bl=bl%4+1 end
+function af()ni=not ni end
+function al()vt=150 end
+ST={{"Volume",al,function()return ak end},
+{"Backlight",ae,function()return bl*25 .."%" end},
+{"Night Mode",af,function()return oo(ni)end},
+{"Tx Power",ag,function()return hi and "High" or "Low" end}}
+MN={{"Contacts",function()ab(1)end},{"Messages",function()ab(2)end},{"Page",function()ab(3)end},{"Zone",an},{"Scan",ai,function()return oo(sc)end},
+{"Settings",function()go("Settings",ST)end},
+{"Radio Info",function()go("Radio Info",{{A},{"Radio ID",nil,function()return me end},{"Site",nil,function()return sn&gt;0 and sx(sn)or "None" end},{"Signal",nil,function()return fl(sl*100).."%" end}})end}}
+AC={function()S={}an()end,ai,ag,function()em=true mt=0 S={}id=0 end,function()ab(1)end,al,ae,af,function()end,function()ab(2)end,function()ab(3)end,function()if not no()then fs=20 end end}
+function aa(a)
+if a&gt;200 then ab(a)elseif a&gt;100 then local q=P[a-100]if q then ac(q)end else AC[a]()end
+end
+function ad(k)
+local s=S[#S]
+if k==2 or k==3 then ak=math.max(0,math.min(20,ak+k*2-5))vt=90 return end
+if k==11 then
+if vt&gt;0 then vt=0 elseif em then em=false ah("Emerg Clear")
+else S[#S]=nil id=0 end
+return
+end
+if k&gt;6 then if O[k+5]==9 then aa(O[k+1])else pk=k end return end
+if vt&gt;0 then if k==5 then vt=0 else ad(k==4 and 3 or 2)end return end
+if s then
+if s[1]=="Call" then return end
+local n=#s[2]
+if k==4 then s[3]=(s[3]-2)%n+1 elseif k==6 then s[3]=s[3]%n+1
+elseif s[2][s[3]][2]then s[2][s[3]][2]()end
+elseif k==5 then go("Menu",MN)
+else c=(c-1+(k==4 and 1 or -1))%(#Z[z]-1)+1 end
+end
+function W(o)
+if o~=(pw&gt;0)then pw=o and 1 or 0 pt=0 S={}em=false sc=false id=0 vt=0 mt=0 end
+end
+gb=I.getBool
+function onTick()
+t=t+1 b=gi(3)h=gi(4)it=h&gt;0 and 0 or it+1 vt=vt-1 mt=mt-1
+local g=gb(4)
+if g~=il then il=g if O[7]==1 or O[7]==2 and not g then W(g)end
+elseif b==1 and h==1 then W(pw==0)end
+if pw==1 then
+pt=pt+1 if pt&gt;100 then pw=2 end
+elseif pw==2 and b&gt;1 and b&lt;12 and(b&lt;4 or ap==0 and not gb(13))and(h==1 or h&gt;25 and h%6==0 and(b&lt;5 or b==6))then ad(b)end
+local on=pw==2
+fs=fs-1
+if pk&gt;0 then
+local k=pk
+if not on or gb(13)then pk=0
+elseif b~=k then pk=0 aa(O[k+1])
+elseif h&gt;44 then pk=0 aa(O[k+5])end
+end
+tx=on and gb(5)
+rx=on and gb(3)
+at=at-1 if at&lt;0 or gb(13)then ap=0 end
+local cr=gi(28)
+if cr~=cl then cl=cr if cr&gt;0 and on then ac({cn(cr),cr})elseif cr&lt;0 and em then em=false ah("Emerg Clear")end end
+am=gi(1)ld=gi(2)cd=gi(7)me=gi(8)sg=gi(9)g=gi(10)if g~=er and g&gt;0 and g~=me or it&gt;900 and id==0 then S={}end er=g es=gi(11)sn=gi(19)sl=I.getNumber(20)
+dr=Z[z][c+1][4]
+local q,w=dr or id&gt;0 and -id or Z[z][c+1][2],0
+for i=5,6 do
+local g=gi(i)
+if g~=0 and(g==q or w==0 and id==0 and(g==-me or sc and nm(g,1)))then w=g end
+end
+local o={on,on and(gb(2)or b==12),em,sc,on and hi,rx}
+local g=gi(26)
+local v={on and ak/20 or 0,z,c,q,id,w,(fs&gt;0 and 1000 or 0)+pw*100+ak,ap,b,h,gi(23),gi(24),gi(25),g,gi(27),me,bl,ni and 1 or 0,pw,(g==-me or g==Z[z][c+1][2]or g&gt;0 and sc and nm(g,1))and 1 or 0,Z[z][c+1][2],er,gi(29),sn,sg,pt}
+o[7]=tx o[8]=dr~=nil
+for i=1,8 do output.setBool(i,o[i])end
+for i=1,26 do output.setNumber(i,v[i])end
+end
+s=screen
+m=1
+function C(r,g,u)s.setColor(r*m,g*m,u*m)end
+vx,vy=0,1
+function R(x,y,w,h)s.drawRectF(x+vx,y*vy,w,h*vy)end
+function T(q,w,v,k)
+k=k or 1
+q=tostring(q)
+for i=1,#q do
+for _,e in ipairs(G[q:sub(i,i)]or{})do R(w+(i-1)*6*k+e[1]*k,v+e[2]*k,k,e[3]*k)end
+end
+end
+function M(q,w,v,k)if #q&gt;10 then k=1 end T(q,fl(w-#q*3*(k or 1)),v,k)end
+function J()if ni then C(190,205,225)else C(4,6,12)end end
+function aj(d)return tx and "Transmitting" or cd==6 and "Found "..sx(sn)or rx and cn(am)or({"Requesting","System Busy","No Response","Searching","Denied"})[cd]or d end
+function onDraw()
+if s.getHeight()&gt;200 then vx=16 vy=2 else vx=0 vy=1 end
+if pw&lt;2 then return end
+m=bl/4
+if ni then C(3,6,16)else C(165,180,195)end
+R(76,14,130,98)
+local p=S[#S]
+if em then
+if t%40&lt;20 then C(200,10,10)else C(90,0,0)end
+R(76,25,130,87)C(255,255,255)M("EMERGENCY",141,46,2)M(tx and "Transmitting" or "Back to clear",141,78)
+elseif not p then
+J()
+if er&gt;0 and er~=me then
+if t%40&lt;20 then C(220,10,10)end
+T("EMERG "..cn(er),81,31)if es&gt;0 then T("at "..sx(es),81,41)end
+else T(Z[z][1],81,31)end
+J()M(ld~=0 and nm(ld)or Z[z][c+1][1],141,51,2)
+M(aj(dr and "Freq "..dr or "Ch "..c),141,78)
+for i=1,4 do
+C(8,40+i%2*18,130)R(43+i*33,99,i&lt;4 and 33 or 31,13)C(230,235,240)M(KL[i],59+i*33,102)
+end
+else
+C(8,50,140)R(76,25,130,12)C(235,240,245)T(p[1],80,27)
+if p[1]=="Call" then
+J()M(p[2],141,50,2)M("ID "..id,141,72)M(aj("Hold PTT to talk"),141,88)
+else
+local f=math.max(0,p[3]-6)
+for i=1,6 do
+local q=p[2][i+f]
+if q then
+local w=27+i*12
+if i+f==p[3]then C(20,90,200)R(76,w-2,130,11)C(255,255,255)else J()end
+T(q[1],80,w)
+if q[3]then local e=tostring(q[3]())T(e,204-#e*6,w)end
+end
+end
+end
+end
+if vt&gt;0 or mt&gt;0 then
+C(150,170,200)R(84,50,114,34)C(8,16,36)R(85,51,112,32)C(235,240,245)
+if vt&gt;0 then
+T("Volume",90,55)T(ak,180,55)
+for i=0,19 do if i&lt;ak then C(40,200,70)else C(40,50,70)end R(91+i*5,68,4,10)end
+else M(ms,141,64)end
+end
+end'><pos x="4" y="4"/><in1 component_id="48"/><in2 component_id="49" node_index="1"/></object></c><c type="56"><object id="50" script='A2="Engine 3"
+W1="XPR 5550e"
+NS="Main=1"
+SN={}for n,g in NS:gmatch("([^=|]+)=(%d+)")do SN[#SN+1]={n,tonumber(g)}end
+fl=math.floor
+gn=input.getNumber
+gb=input.getBool
+K,F=" !%()+-./:&lt;&gt;0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghiklmnopqrstuvwxyzj",[=[????????D{??Wk__eb?GIGw??BaIA?A@BwOGA@?_OG??EB???_____??BXk??GIGgGAAaIA?Ngkea}?GF}C?PhLFBAKX[UA`CNxGgWMWkUIfKHKeS{?ogfa@LhKeQuFdKeQE^aHCb}LhKeR~GgKEA}FCSEB~OXKeR~?PGcR~]hKeA}^p?_P~?GN}A??V{E?_OSPOP~OGCA@~^oOoD~^q?_H~NgKEA}@`GcR~VcLEA}PdHcR~KXKeRE?ON{A@NwCA?~FsC@?^NwBa?~Wq__hb@pF?OFOwkeb`]IdQg_MGcQP~GGcQGw^xCQGwEIdQgw?_Gf{GNiTIcK]?_OP~?GFuG??Ga_`~?GF}A?]?`_H{]?_OP{MGcQGwAA`Oh{^B@OgGA?_OP{GIdQhGGGCP}C^CCA?{FCC@?[NGBA?{PD@@PCNIDA_KPHdRHC?FkQ?_]=]
+G={}
+for n=1,#K do
+local g={}
+local v=0
+for i=n*6-5,n*6 do v=v*64+F:byte(i)-63 end
+for c=0,4 do
+local a
+for b=0,7 do
+if b&lt;7 and v&gt;&gt;c*7+b&amp;1==1 then a=a or b elseif a then g[#g+1]={c,a,b-a}a=nil end
+end
+end
+G[K:sub(n,n)]=g
+end
+function sx(i)for _,k in ipairs(SN)do if k[2]==i then return k[1]end end return "Site "..i end
+pw,bl,ni,sn,sg,pt=0,4,false,0,0,0
+hi,sc,rx,tx,dr=true,false,false,false,false
+function onTick()
+bl=gn(17)ni=gn(18)==1 pw=gn(19)sn=fl(gn(24))sg=gn(25)pt=gn(26)
+sc=gb(4)hi=gb(5)rx=gb(6)tx=gb(7)dr=gb(8)
+end
+s=screen
+m=1
+function C(r,g,u)s.setColor(r*m,g*m,u*m)end
+vx,vy=0,1
+function R(x,y,w,h)s.drawRectF(x+vx,y*vy,w,h*vy)end
+function T(q,w,v,k)
+k=k or 1
+q=tostring(q)
+for i=1,#q do
+for _,e in ipairs(G[q:sub(i,i)]or{})do R(w+(i-1)*6*k+e[1]*k,v+e[2]*k,k,e[3]*k)end
+end
+end
+function M(q,w,v,k)if #q&gt;10 then k=1 end T(q,fl(w-#q*3*(k or 1)),v,k)end
+function J()if ni then C(190,205,225)else C(4,6,12)end end
+function onDraw()
+if s.getHeight()&gt;200 then vx=16 vy=2 else vx=0 vy=1 end
+m=1
+if pw&gt;0 then C(200,205,210)else C(70,74,80)end
+T("OK",228,56)for i=1,4 do T("P"..i,50+i*34,131)end
+C(150,155,162)T("XPR 5550e",255,20)
+if pw==0 then C(5,7,8)R(76,14,130,98)return end
+m=bl/4
+if pw==1 then
+if ni then C(3,6,16)else C(165,180,195)end
+R(76,14,130,98)
+J()M(W1,141,42,2)M(A2,141,66)C(10,60,170)R(91,84,pt,5)return
+end
+C(8,16,36)R(76,14,130,11)
+C(210,220,230)
+if rx then for i=0,sg-1 do R(79+i*3,22-i*2,2,i*2+1)end end
+T(hi and "H" or "L",94,16)
+if sc and not dr then R(104,15,6,2)R(108,17,2,1)R(107,18,2,1)R(106,19,2,1)R(105,20,2,1)R(104,21,8,2)R(109,19,1,6)R(110,20,1,4)end
+if tx then C(60,230,60)T("TX",190,16)elseif rx then C(240,190,30)T("RX",190,16)elseif dr or sn&gt;0 then local n=dr and "Talkaround" or sx(sn)T(n,204-#n*6,16)end
+end'><pos x="5" y="5.5"/><in1 component_id="7"/><in2 component_id="7" node_index="1"/></object></c><c type="56"><object id="8" script='PS="Dispatch=1|Engine 3=203|Medic 1=301|Chief=100"
+MS="En Route|On Scene|Transporting|At Hospital|Available|In Quarters|Out of Service|Need Backup"
+PG="Station 1=1|Station 2=2|All Call=99"
+NS="Main=1"
+RL={1,99}
+RT,PX=10*60,true
+function PL(s,t)for n,g in s:gmatch("([^=|]+)=(%d+)")do t[#t+1]={n,tonumber(g)}end return t end
+P=PL(PS,{})G2=PL(PG,{})SN=PL(NS,{})X={}
+for n in MS:gmatch("[^|]+")do X[#X+1]=n end
+I=input
+fl=math.floor
+K,F=" !%()+-./:&lt;&gt;0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghiklmnopqrstuvwxyzj",[=[????????D{??Wk__eb?GIGw??BaIA?A@BwOGA@?_OG??EB???_____??BXk??GIGgGAAaIA?Ngkea}?GF}C?PhLFBAKX[UA`CNxGgWMWkUIfKHKeS{?ogfa@LhKeQuFdKeQE^aHCb}LhKeR~GgKEA}FCSEB~OXKeR~?PGcR~]hKeA}^p?_P~?GN}A??V{E?_OSPOP~OGCA@~^oOoD~^q?_H~NgKEA}@`GcR~VcLEA}PdHcR~KXKeRE?ON{A@NwCA?~FsC@?^NwBa?~Wq__hb@pF?OFOwkeb`]IdQg_MGcQP~GGcQGw^xCQGwEIdQgw?_Gf{GNiTIcK]?_OP~?GFuG??Ga_`~?GF}A?]?`_H{]?_OP{MGcQGwAA`Oh{^B@OgGA?_OP{GIdQhGGGCP}C^CCA?{FCC@?[NGBA?{PD@@PCNIDA_KPHdRHC?FkQ?_]=]
+G={}
+for n=1,#K do
+local g={}
+local v=0
+for i=n*6-5,n*6 do v=v*64+F:byte(i)-63 end
+for c=0,4 do
+local a
+for b=0,7 do
+if b&lt;7 and v&gt;&gt;c*7+b&amp;1==1 then a=a or b elseif a then g[#g+1]={c,a,b-a}a=nil end
+end
+end
+G[K:sub(n,n)]=g
+end
+S={}IB={}Q={}ag={}
+t,b,h,rq,rs,ap,pw,un,q,me=0,0,0,0,0,0,0,0,0,0
+ab,wt,al,nt,af=nil,nil,nil,0,""
+id,le=0,0
+ph,sr,sw=0,{},0
+function sx(i)for _,k in ipairs(SN)do if k[2]==i then return k[1]end end return "Site "..i end
+at,pr,cr,ct,bl,ni=0,0,0,0,4,false
+gn=I.getNumber
+function gi(i)return fl(gn(i))end
+function cn(i)for _,k in ipairs(P)do if k[2]==i then return k[1]end end return "ID "..i end
+function an(s)af=s nt=100 end
+function go(n,l)if #l&gt;0 then S[#S+1]={n,l,1}else an("List Empty")end end
+function ao(k,c,g)Q[#Q+1]={k,c,g}S={}an("Sending")end
+function ak(f)local l={}for i,x in ipairs(X)do l[i]={x,function()f(i)end}end go("Message",l)end
+function aj(i)local g=G2[i]if g and PX then ao(6,0,g[2])else an("Not Allowed")end end
+function ah(k)
+local d=k[2]
+go(k[1],{{"Private Call",function()cr=d ct=20 S={}end},{"Message",function()ak(function(i)ao(1,i,-d)end)end},{"Call Alert",function()ao(3,0,-d)end},{"Radio Check",function()ao(4,0,-d)end}})
+end
+function aq(f,a)local l={a}for _,k in ipairs(P)do l[#l+1]={k[1],function()f(k)end}end return l end
+function ad()
+local l={}
+for i,m in ipairs(IB)do l[i]={cn(m[1])..": "..m[2],function()al={0,m[1],m[2],600}end}end
+un=0 go("Inbox",l)
+end
+function ai(a)
+if a==1 then go("Contacts",aq(ah))
+elseif a==2 then go("Messages",{{"Inbox",ad,function()return #IB end},{"Send Message",function()ak(function(i)go("Send To",aq(function(k)ao(1,i,-k[2])end,{"This Channel",function()ao(1,i,q)end}))end)end}})
+elseif a==3 then local l={}for i,g in ipairs(G2)do l[i]={g[1],function()aj(i)end}end go("Page",l)
+elseif a&gt;300 then if X[a-300]then ao(1,a-300,q)end
+elseif a&gt;200 then aj(a-200)end
+end
+function aa(s,x)table.insert(IB,1,{s,x})IB[11]=nil un=un+1 end
+function ac(k,c,g,s,am)
+if k==6 then
+for _,r in ipairs(RL)do if r==g then
+local n="Page"
+for _,z in ipairs(G2)do if z[2]==g then n=z[1]end end
+aa(s,n)al={6,s,n,3600}pr=RT
+end end
+return
+end
+if not am then return end
+if k==7 then
+if wt and wt[2]==s then an(wt[1]==1 and "Delivered" or wt[1]==3 and "Alert Received" or "Radio On Air")wt=nil end
+return
+end
+if g&lt;0 then Q[#Q+1]={7,k,-s}end
+if k==1 then local x=X[c]or "Message "..c aa(s,x)if not al or al[1]&lt;3 then al={1,s,x,480}end at=35
+elseif k==3 then aa(s,"Call Alert")al={3,s,"Call Alert",3600}
+elseif k==8 then if c==0 then al={1,s,"Emergency Received",480}at=35 else cr=-1 ct=20 end end
+end
+function ae(k)
+if al then
+if k==5 and al[1]==3 then cr=al[2]ct=20 S={}end
+if al[1]&gt;0 and un&gt;0 then un=un-1 end
+al=nil pr=0
+return
+end
+local s=S[#S]
+if not s then return end
+local n=#s[2]
+if k==4 then s[3]=(s[3]-2)%n+1 elseif k==6 then s[3]=s[3]%n+1
+elseif k==5 then s[2][s[3]][2]()
+elseif k==11 then S[#S]=nil end
+end
+function onTick()
+t=t+1
+pw=gi(19)b=gi(9)h=gi(10)me=gi(16)bl=gi(17)ni=gn(18)==1 q=gi(21)
+nt=nt-1 at=at-1 pr=pr-1 ct=ct-1
+if ct&lt;=0 then cr=0 end
+local on=pw==2
+local a=gi(8)
+if a~=ap then ap=a if on and a&gt;0 then S={}al=nil ai(a)h=0 end end
+if not on then S={}Q={}al=nil ab=nil wt=nil nt=0 at=0 pr=0 end
+if h&gt;0 then id=0 end id=id+1
+local e=gi(22)
+if e~=le and e&gt;0 and e~=me and(not al or al[1]&lt;3)then S={}al=nil end le=e
+if id&gt;900 then S={}end
+local r=gi(23)
+local f=fl(r/100000)
+if f==1 and ph~=1 then sr={}sw=0 end
+if f~=ph then ph=f sh=f&gt;0 end
+if not on or f==2 and h==1 or I.getBool(2)then sh=false end
+r=r%100000
+if f&gt;0 and r&gt;0 then
+local i,o=fl(r/1000),false
+for _,k in ipairs(sr)do if k[1]==i then o=true end end
+if not o then sr[#sr+1]={i,r%1000}table.sort(sr,function(x,y)return x[2]&gt;y[2]end)end
+end
+if f==2 then sw=gi(24)end
+local sq,s=gi(12),gi(15)
+if on and sq&gt;0 and s~=me then
+local id=s*10000+sq
+if not(ag[id]and t-ag[id]&lt;1800)then local o=gi(13)-1000 ac(fl(o/100),o%100,gi(14),s,gn(20)==1)end
+ag[id]=t
+end
+if ab then
+local r=gi(11)
+if fl(r/10)==rq and r%10&gt;0 then
+local k=ab[1]
+if k&lt;7 then
+an(r%10&gt;1 and "Not Sent" or k==6 and "Page Sent" or "Sent")
+if r%10==1 and ab[3]&lt;0 then wt={k,-ab[3],480}end
+end
+ab=nil
+end
+elseif #Q&gt;0 then ab=table.remove(Q,1)rq=rq%99+1 end
+if wt then wt[3]=wt[3]-1 if wt[3]&lt;=0 then wt=nil an("No Answer")end end
+if al then al[4]=al[4]-1 if al and al[4]&lt;=0 then al=nil end end
+if on and(al or #S&gt;0)and(b&gt;3 and b&lt;7 or b&gt;6 and b&lt;12)and(h==1 or h&gt;25 and h%6==0 and(b==4 or b==6)and not al)then ae(b&lt;7 and b or 11)end
+output.setBool(1,on and(al~=nil or #S&gt;0))
+output.setBool(2,on and(at&gt;0 or al~=nil and al[1]==3 and t%120&lt;35))
+output.setBool(3,on and pr&gt;0)
+output.setNumber(1,ab and rq*10000+1000+ab[1]*100+ab[2]or 0)
+output.setNumber(2,ab and ab[3]or 0)
+output.setNumber(3,cr)
+end
+s=screen
+m=1
+function C(r,g,u)s.setColor(r*m,g*m,u*m)end
+vx,vy=0,1
+function R(x,y,w,h)s.drawRectF(x+vx,y*vy,w,h*vy)end
+function T(q,w,v,k)
+k=k or 1
+q=tostring(q)
+for i=1,#q do
+for _,e in ipairs(G[q:sub(i,i)]or{})do R(w+(i-1)*6*k+e[1]*k,v+e[2]*k,k,e[3]*k)end
+end
+end
+function M(q,w,v,k)if #q&gt;10 then k=1 end T(q,fl(w-#q*3*(k or 1)),v,k)end
+function J()if ni then C(190,205,225)else C(4,6,12)end end
+function onDraw()
+if s.getHeight()&gt;200 then vx=16 vy=2 else vx=0 vy=1 end
+if pw~=2 then return end
+m=bl/4
+local p=S[#S]
+if al then
+local k,f=al[1],t%30&lt;15
+if k==6 and f then C(200,10,10)elseif k==6 then C(110,0,0)elseif k==3 then C(8,50,140)else C(8,16,36)end
+R(76,25,130,87)C(255,255,255)
+M(k==6 and "PAGE" or k==3 and "CALL ALERT" or "Message",141,30)
+M(k==6 and al[3]or cn(al[2]),141,48,2)M(k==6 and "from "..cn(al[2])or k==3 and "OK to call back" or al[3],141,74)M("Any key clears",141,98)
+elseif p then
+if ni then C(3,6,16)else C(165,180,195)end
+R(76,25,130,87)
+C(8,50,140)R(76,25,130,12)C(235,240,245)T(p[1],80,27)
+local f=math.max(0,p[3]-6)
+for i=1,6 do
+local q=p[2][i+f]
+if q then
+local w=27+i*12
+if i+f==p[3]then C(20,90,200)R(76,w-2,130,11)C(255,255,255)else J()end
+T(q[1]:sub(1,21),80,w)
+if q[3]then local e=tostring(q[3]())T(e,204-#e*6,w)end
+end
+end
+end
+if sh and not al and not p then
+if ni then C(3,6,16)else C(165,180,195)end
+R(76,25,130,87)
+C(8,50,140)R(76,25,130,12)C(235,240,245)T(ph==1 and "Site Search..." or "Site Search",80,27)
+if #sr==0 then J()M(ph==1 and "Listening" or "No Sites Found",141,62)end
+for i=1,math.min(6,#sr)do
+local k,w=sr[i],27+i*12
+local g=k[1]==sw
+if g then C(20,90,200)R(76,w-2,130,11)end
+if g then C(255,255,255)else J()end
+T(sx(k[1]),80,w)
+local e=k[2]&gt;100 and "OK" or k[2].."%"
+T(e,204-#e*6,w)
+if k[2]&lt;101 then
+if g then C(10,40,110)else C(120,135,150)end
+R(154,w,24,7)C(40,200,70)R(154,w,math.max(1,fl(k[2]*.24)),7)
+end
+end
+end
+if un&gt;0 then C(240,200,60)R(115,16,9,7)C(8,16,36)R(116,17,1,1)R(117,18,1,1)R(118,19,3,1)R(121,18,1,1)R(122,17,1,1)end
+if nt&gt;0 then C(150,170,200)R(84,50,114,34)C(8,16,36)R(85,51,112,32)C(235,240,245)M(af,141,64)end
+end'><pos x="5.5" y="4"/><in1 component_id="7"/><in2 component_id="50" node_index="1"/></object></c><c type="29"><object id="53" i="9"><pos x="9" y="3"/><in1 component_id="48"/></object></c><c type="31"><object id="55" i="11"><pos x="9" y="2.5"/><in1 component_id="48"/></object></c><c type="31"><object id="57"><pos x="9" y="2"/><in1 component_id="7"/></object></c><c type="29"><object id="59" i="6"><pos x="9" y="1.5"/><in1 component_id="48"/></object></c><c type="29"><object id="61" i="7"><pos x="9" y="1"/><in1 component_id="48"/></object></c><c type="29"><object id="63" i="8"><pos x="9" y="0.5"/><in1 component_id="48"/></object></c><c type="29"><object id="66" i="1"><pos x="9"/><in1 component_id="8"/></object></c><c type="29"><object id="68" i="2"><pos x="9" y="-0.5"/><in1 component_id="8"/></object></c><c type="29"><object id="70" i="13"><pos x="9" y="-1"/><in1 component_id="48"/></object></c><c type="29"><object id="72" i="14"><pos x="9" y="-1.5"/><in1 component_id="48"/></object></c><c type="29"><object id="74" i="15"><pos x="9" y="-2"/><in1 component_id="48"/></object></c><c type="29"><object id="76" i="16"><pos x="9" y="-2.5"/><in1 component_id="48"/></object></c><c type="29"><object id="78" i="17"><pos x="9" y="-3"/><in1 component_id="48"/></object></c></components><components_bridge><c type="4"><object id="1"><pos x="-8" y="6"/></object></c><c type="4"><object id="2"><pos x="-8" y="5.25"/></object></c><c type="2"><object id="3"><pos x="-8" y="4.5"/></object></c><c><object id="4"><pos x="-8" y="3.75"/></object></c><c><object id="5"><pos x="-8" y="3"/></object></c><c type="7"><object id="51"><pos x="12" y="6"/><in1 component_id="8" node_index="1"/></object></c><c type="5"><object id="52"><pos x="12" y="5.25"/><in1 component_id="48"/></object></c><c type="1"><object id="54"><pos x="12" y="4.5"/><in1 component_id="53"/></object></c><c type="3"><object id="56"><pos x="12" y="3.75"/><in1 component_id="55"/></object></c><c type="3"><object id="58"><pos x="12" y="3"/><in1 component_id="57"/></object></c><c type="1"><object id="60"><pos x="12" y="2.25"/><in1 component_id="59"/></object></c><c type="1"><object id="62"><pos x="12" y="1.5"/><in1 component_id="61"/></object></c><c type="1"><object id="64"><pos x="12" y="0.75"/><in1 component_id="63"/></object></c><c type="5"><object id="65"><pos x="12"/><in1 component_id="7"/></object></c><c type="1"><object id="67"><pos x="12" y="-0.75"/><in1 component_id="66"/></object></c><c type="1"><object id="69"><pos x="12" y="-1.5"/><in1 component_id="68"/></object></c><c type="1"><object id="71"><pos x="12" y="-2.25"/><in1 component_id="70"/></object></c><c type="1"><object id="73"><pos x="12" y="-3"/><in1 component_id="72"/></object></c><c type="1"><object id="75"><pos x="12" y="-3.75"/><in1 component_id="74"/></object></c><c type="1"><object id="77"><pos x="12" y="-4.5"/><in1 component_id="76"/></object></c><c type="1"><object id="79"><pos x="12" y="-5.25"/><in1 component_id="78"/></object></c></components_bridge><groups/></group></microprocessor_definition><vp x="-2" y="1" z="1"/><logic_slots><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/><slot/></logic_slots></o></c></components></body></bodies><logic_node_links><logic_node_link type="7"><voxel_pos_0 x="1" y="1" z="2"/><voxel_pos_1 x="1" y="1" z="4"/></logic_node_link><logic_node_link type="7"><voxel_pos_0 x="1" y="2" z="4"/><voxel_pos_1 x="1" y="1"/></logic_node_link><logic_node_link><voxel_pos_0 x="-2" y="1"/><voxel_pos_1 x="1" y="1" z="2"/></logic_node_link><logic_node_link><voxel_pos_0 x="-2" y="1" z="-1"/><voxel_pos_1 y="1"/></logic_node_link><logic_node_link type="4"><voxel_pos_0 y="1" z="-1"/><voxel_pos_1 y="1"/></logic_node_link><logic_node_link type="4"><voxel_pos_0 y="1" z="-1"/><voxel_pos_1 x="-2" y="1"/></logic_node_link><logic_node_link type="4"><voxel_pos_0 y="1" z="-1"/><voxel_pos_1 x="-2" y="1" z="-1"/></logic_node_link><logic_node_link type="4"><voxel_pos_0 y="1" z="-1"/><voxel_pos_1 x="1" y="1" z="-1"/></logic_node_link><logic_node_link type="4"><voxel_pos_0 y="1" z="-1"/><voxel_pos_1 x="1" y="1"/></logic_node_link><logic_node_link type="4"><voxel_pos_0 y="1" z="-1"/><voxel_pos_1 x="1" y="1" z="1"/></logic_node_link><logic_node_link type="4"><voxel_pos_0 y="1" z="-1"/><voxel_pos_1 x="1" y="1" z="2"/></logic_node_link><logic_node_link type="4"><voxel_pos_0 y="1" z="-1"/><voxel_pos_1 x="1" y="1" z="3"/></logic_node_link><logic_node_link type="4"><voxel_pos_0 y="1" z="-1"/><voxel_pos_1 x="1" y="1" z="4"/></logic_node_link><logic_node_link type="4"><voxel_pos_0 y="1" z="-1"/><voxel_pos_1 x="1" y="1" z="5"/></logic_node_link><logic_node_link type="4"><voxel_pos_0 y="1" z="-1"/><voxel_pos_1 x="1" y="1" z="7"/></logic_node_link><logic_node_link type="4"><voxel_pos_0 y="1" z="-1"/><voxel_pos_1 x="1" y="1" z="9"/></logic_node_link><logic_node_link type="4"><voxel_pos_0 y="1" z="-1"/><voxel_pos_1 x="1" y="1" z="11"/></logic_node_link><logic_node_link><voxel_pos_0 x="-2" y="1"/><voxel_pos_1 x="-2" y="1" z="2"/></logic_node_link><logic_node_link><voxel_pos_0 x="-2" y="1" z="-1"/><voxel_pos_1 x="-1" y="1" z="2"/></logic_node_link><logic_node_link><voxel_pos_0 x="-1" y="1" z="4"/><voxel_pos_1 x="1" y="1" z="1"/></logic_node_link><logic_node_link><voxel_pos_0 x="-1" y="1" z="3"/><voxel_pos_1 x="1" y="1" z="4"/></logic_node_link><logic_node_link><voxel_pos_0 x="-2" y="1" z="6"/><voxel_pos_1 x="1" y="1" z="-1"/></logic_node_link><logic_node_link><voxel_pos_0 x="-1" y="1" z="6"/><voxel_pos_1 x="1" y="1" z="3"/></logic_node_link><logic_node_link><voxel_pos_0 y="1" z="6"/><voxel_pos_1 x="1" y="1" z="5"/></logic_node_link><logic_node_link><voxel_pos_0 x="-2" y="1" z="3"/><voxel_pos_1 x="1" y="1" z="9"/></logic_node_link><logic_node_link><voxel_pos_0 y="1" z="2"/><voxel_pos_1 x="1" y="1" z="7"/></logic_node_link><logic_node_link><voxel_pos_0 y="1" z="4"/><voxel_pos_1 x="1" y="1" z="11"/></logic_node_link><logic_node_link type="1"><voxel_pos_0 y="1" z="3"/><voxel_pos_1 x="1" y="2" z="4"/></logic_node_link><logic_node_link type="1"><voxel_pos_0 x="1" y="3" z="4"/><voxel_pos_1 y="1" z="1"/></logic_node_link><logic_node_link type="5"><voxel_pos_0 x="-2" y="1" z="3"/><voxel_pos_1 x="1" y="1" z="4"/></logic_node_link><logic_node_link type="5"><voxel_pos_0 x="1" y="2" z="4"/><voxel_pos_1 x="-1" y="1" z="1"/></logic_node_link><logic_node_link type="5"><voxel_pos_0 y="1"/><voxel_pos_1 x="-2" y="1" z="1"/></logic_node_link><logic_node_link type="6"><voxel_pos_0 y="1" z="2"/><voxel_pos_1 y="1"/></logic_node_link></logic_node_links></vehicle>

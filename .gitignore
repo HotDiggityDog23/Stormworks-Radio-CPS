@@ -1,0 +1,4 @@
+*.exe
+__pycache__/
+server/data/
+server/.env
