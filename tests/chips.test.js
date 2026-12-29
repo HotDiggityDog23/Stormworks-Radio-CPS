@@ -48,3 +48,8 @@ const importedSystem=C.readSystem({
 a.ok(importedSystem,'system file fixture is accepted');
 a.equal(importedSystem.contacts[0].name.length,20,'system-file contact names are clamped to 20 characters');
 console.log('ok system-scoped IDs and 20-character contacts');
+
+const roundTrip=C.newRadio({id:88,contacts:[{name:validContactName,id:89}]});
+a.ok(C.radioScripts(fw,roundTrip).msg.includes(validContactName+'=89'));
+a.deepEqual(C.parse(C.toXml(fw,roundTrip)),roundTrip);
+
