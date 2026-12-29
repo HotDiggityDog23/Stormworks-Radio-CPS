@@ -29,7 +29,7 @@ const R={
  // a radio or console was written: put it in contacts. Members can't change anything else
  radio:{post:1,f:(q,w)=>{
   if(!S.system)throw new Bad(409,'The system has no channels yet.');
-  const name=clean(q.name,14);if(!int(q.id)||!name)throw new Bad(400,'Bad name or ID.');
+  const name=clean(q.name,20);if(!int(q.id)||!name)throw new Bad(400,'Bad name or ID.');
   const c=S.contacts[q.id];if(c&&c.own&&c.own!==w.me&&!w.owner)throw new Bad(409,`ID ${q.id} belongs to ${c.name}.`,{taken:c.name});
   if(!c){if(Object.keys(S.contacts).length>=500)throw new Bad(413,'The contact list is full.');if(!w.owner){if(Object.values(S.contacts).filter(x=>x.own===w.me).length>=25)throw new Bad(413,'You have 25 radios on the system, which is the most one person can have.');slow(w.ip)}}
   if(q.old!==q.id&&int(q.old)){const o=S.contacts[q.old];if(o&&o.own===w.me){delete S.contacts[q.old];S.gone.push('c'+q.old)}}
