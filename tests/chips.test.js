@@ -12,3 +12,19 @@ for(const d of chips){
  a.deepEqual(C.parse(C.toXml(fw,d)),d);
  for(const [k,s] of Object.entries(d.type==='radio'?C.radioScripts(fw,d):d.type==='console'?C.consoleScripts(fw,d):{site:C.siteScript(fw,d)}))a.ok(s.length<=C.LIMIT,`${k} is too long`);
  console.log('ok',C.fileName(d))}
+
+// Name/ID regression coverage: hyphens survive generation and 20-char contacts fit.
+const named=C.newRadio({id:88,alias:'RFR-OKTA21',contacts:[{name:'RFR-OKTA21-UNIT-0001',id:89}]});
+a.equal(C.clean(named.alias),'RFR-OKTA21');
+a.equal(C.clean(named.contacts[0].name),'RFR-OKTA21-UNIT-0001');
+a.deepEqual(C.check(fw,named,[]).filter(e=>e.lvl==='error'),[]);
+a.ok(C.radioScripts(fw,named).msg.includes('RFR-OKTA21-UNIT-0001=89'));
+a.deepEqual(C.parse(C.toXml(fw,named)),named);
+
+// Radio and console IDs share one namespace inside a system.
+const duplicateRadio=C.newRadio({id:203,sysId:radio.sysId});
+a.ok(C.check(fw,duplicateRadio,[radio]).some(e=>e.lvl==='error'&&e.msg.includes('Radio ID 203')));
+const duplicateConsole=C.newConsole({id:radio.id,sysId:radio.sysId});
+a.ok(C.check(fw,duplicateConsole,[radio]).some(e=>e.lvl==='error'&&e.msg.includes('Radio ID 203')));
+const duplicateSite=C.newSite({id:S[0].id,sysId:S[0].sysId});
+a.ok(C.check(fw,duplicateSite,[S[0]]).some(e=>e.lvl==='error'&&e.msg.includes('Site ID 1')));
